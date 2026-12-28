@@ -3,60 +3,89 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-  <meta name="theme-color" content="#FAF8F4" />
+  <meta name="theme-color" content="#0D4A43" />
   <meta name="apple-mobile-web-app-capable" content="yes" />
-  <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
   <meta name="apple-mobile-web-app-title" content="UAE Roadmap" />
-  <title>Дорожная карта поступления · ОАЭ и мир</title>
+  <title>UAE Roadmap · План поступления AI / CS</title>
   <link rel="manifest" href="./manifest.json" />
-  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512'%3E%3Crect width='512' height='512' rx='112' fill='%23FAF8F4'/%3E%3Crect x='24' y='24' width='464' height='464' rx='92' fill='%23FFFFFF' stroke='%23B8860B' stroke-width='16'/%3E%3Cpath d='M136 352L256 128L376 352' fill='none' stroke='%230F766E' stroke-width='34' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cpath d='M182 276H330' fill='none' stroke='%23B8860B' stroke-width='30' stroke-linecap='round'/%3E%3Ccircle cx='256' cy='128' r='22' fill='%23B8860B'/%3E%3C/svg%3E" />
-  <link rel="apple-touch-icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512'%3E%3Crect width='512' height='512' rx='112' fill='%23FAF8F4'/%3E%3Crect x='24' y='24' width='464' height='464' rx='92' fill='%23FFFFFF' stroke='%23B8860B' stroke-width='16'/%3E%3Cpath d='M136 352L256 128L376 352' fill='none' stroke='%230F766E' stroke-width='34' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cpath d='M182 276H330' fill='none' stroke='%23B8860B' stroke-width='30' stroke-linecap='round'/%3E%3Ccircle cx='256' cy='128' r='22' fill='%23B8860B'/%3E%3C/svg%3E" />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512'%3E%3Crect width='512' height='512' rx='112' fill='%230B3B36'/%3E%3Crect x='24' y='24' width='464' height='464' rx='92' fill='none' stroke='%23D4AF37' stroke-width='16' stroke-opacity='0.65'/%3E%3Cpath d='M136 352L256 128L376 352' fill='none' stroke='%23FFFFFF' stroke-width='34' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cpath d='M182 276H330' fill='none' stroke='%23D4AF37' stroke-width='30' stroke-linecap='round'/%3E%3Ccircle cx='256' cy='128' r='22' fill='%23D4AF37'/%3E%3C/svg%3E" />
+  <link rel="apple-touch-icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512'%3E%3Crect width='512' height='512' rx='112' fill='%230B3B36'/%3E%3Crect x='24' y='24' width='464' height='464' rx='92' fill='none' stroke='%23D4AF37' stroke-width='16' stroke-opacity='0.65'/%3E%3Cpath d='M136 352L256 128L376 352' fill='none' stroke='%23FFFFFF' stroke-width='34' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cpath d='M182 276H330' fill='none' stroke='%23D4AF37' stroke-width='30' stroke-linecap='round'/%3E%3Ccircle cx='256' cy='128' r='22' fill='%23D4AF37'/%3E%3C/svg%3E" />
   <style>
     :root {
-      --bg: #FAF8F4;
-      --bg-elevated: #FFFFFF;
-      --bg-soft: #F3EFE6;
-      --border: #E8E2D5;
-      --border-strong: #D6CCB8;
-      --text: #1C1917;
+      --bg: #F6F3EC;
+      --bg-card: #FFFFFF;
+      --bg-soft: #F2EDE3;
+      --bg-subtle: #FAF8F3;
+      --border: #E8E0D0;
+      --border-strong: #D6CBB4;
+      --text: #18181B;
       --text-muted: #57534E;
       --text-soft: #78716C;
-      --gold: #B8860B;
-      --gold-bg: #FDF8E8;
-      --gold-border: #EBD8A0;
-      --emerald: #0F766E;
-      --emerald-bg: #ECFDF5;
-      --emerald-border: #A7F3D0;
-      --blue: #1D4ED8;
-      --blue-bg: #EFF6FF;
+
+      --emerald-950: #072A26;
+      --emerald-900: #0B3B36;
+      --emerald-800: #0F524A;
+      --emerald-700: #0F766E;
+      --emerald-600: #14B8A6;
+      --emerald-bg: #EAF7F4;
+      --emerald-border: #B7E4DC;
+
+      --gold-700: #8A6208;
+      --gold-600: #B8860B;
+      --gold-500: #D4AF37;
+      --gold-bg: #FDF7E7;
+      --gold-border: #EBD599;
+
+      --blue: #1E40AF;
+      --blue-bg: #EEF4FF;
+      --blue-border: #C7DBFE;
+
       --purple: #6D28D9;
-      --purple-bg: #F5F3FF;
+      --purple-bg: #F4F0FF;
+      --purple-border: #DDD0FE;
+
       --rose: #BE123C;
-      --rose-bg: #FFF1F2;
+      --rose-bg: #FFF1F4;
+      --rose-border: #FECDD8;
+
       --amber: #B45309;
-      --amber-bg: #FFFBEB;
-      --shadow-sm: 0 1px 2px rgba(28, 25, 23, 0.05);
-      --shadow-md: 0 6px 18px rgba(28, 25, 23, 0.06);
-      --radius-lg: 18px;
-      --radius-md: 12px;
-      --radius-sm: 9px;
+      --amber-bg: #FEF7E6;
+      --amber-border: #FDE2A4;
+
+      --shadow-xs: 0 1px 2px rgba(24, 24, 27, 0.04);
+      --shadow-sm: 0 4px 14px rgba(24, 24, 27, 0.05), 0 1px 3px rgba(24, 24, 27, 0.04);
+      --shadow-md: 0 12px 30px rgba(11, 59, 54, 0.09), 0 2px 6px rgba(24, 24, 27, 0.04);
+      --shadow-hero: 0 18px 40px rgba(7, 42, 38, 0.22);
+
+      --r-xl: 22px;
+      --r-lg: 18px;
+      --r-md: 13px;
+      --r-sm: 10px;
+      --safe-top: env(safe-area-inset-top, 0px);
       --safe-bottom: env(safe-area-inset-bottom, 0px);
     }
 
     * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+
     html, body {
       margin: 0;
       padding: 0;
-      background: var(--bg);
+      background-color: var(--bg);
+      background-image:
+        radial-gradient(900px 420px at 12% -5%, rgba(212, 175, 55, 0.10), transparent 60%),
+        radial-gradient(800px 380px at 90% 0%, rgba(15, 118, 110, 0.08), transparent 55%);
+      background-attachment: fixed;
       color: var(--text);
-      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Roboto, Inter, sans-serif;
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text", "Inter", "Segoe UI", Roboto, sans-serif;
       line-height: 1.45;
       -webkit-font-smoothing: antialiased;
     }
 
     body {
       min-height: 100vh;
-      padding-bottom: calc(40px + var(--safe-bottom));
+      padding-top: var(--safe-top);
+      padding-bottom: calc(44px + var(--safe-bottom));
     }
 
     .app-shell {
@@ -65,96 +94,191 @@
       padding: 18px 18px 28px;
     }
 
-    /* Header */
-    .topbar {
+    /* SVG icon utility */
+    .ico {
+      width: 18px;
+      height: 18px;
+      stroke: currentColor;
+      fill: none;
+      stroke-width: 1.9;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+      flex-shrink: 0;
+    }
+    .ico-sm { width: 15px; height: 15px; }
+    .ico-lg { width: 21px; height: 21px; }
+
+    /* Hero Header */
+    .hero {
+      position: relative;
+      overflow: hidden;
+      border-radius: var(--r-xl);
+      padding: 20px 22px 18px;
+      margin-bottom: 18px;
+      color: #FFFFFF;
+      background:
+        radial-gradient(420px 220px at 92% -10%, rgba(212, 175, 55, 0.28), transparent 65%),
+        radial-gradient(360px 240px at 0% 100%, rgba(20, 184, 166, 0.22), transparent 65%),
+        linear-gradient(135deg, var(--emerald-950) 0%, var(--emerald-900) 48%, var(--emerald-800) 100%);
+      border: 1px solid rgba(212, 175, 55, 0.30);
+      box-shadow: var(--shadow-hero);
+    }
+    .hero::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      pointer-events: none;
+      opacity: 0.07;
+      background-image: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M30 2L58 30L30 58L2 30Z' fill='none' stroke='%23D4AF37' stroke-width='1'/%3E%3Ccircle cx='30' cy='30' r='6' fill='none' stroke='%23D4AF37' stroke-width='1'/%3E%3C/svg%3E");
+    }
+    .hero-inner { position: relative; z-index: 1; }
+    .hero-top {
       display: flex;
-      flex-wrap: wrap;
-      align-items: center;
+      align-items: flex-start;
       justify-content: space-between;
       gap: 12px;
-      padding: 16px 20px;
-      background: var(--bg-elevated);
-      border: 1px solid var(--border);
-      border-radius: var(--radius-lg);
-      box-shadow: var(--shadow-sm);
-      margin-bottom: 16px;
+      flex-wrap: wrap;
     }
     .brand {
       display: flex;
       align-items: center;
-      gap: 12px;
+      gap: 13px;
       min-width: 0;
     }
     .brand-mark {
-      width: 42px;
-      height: 42px;
-      border-radius: 12px;
-      background: linear-gradient(135deg, #FDF8E8 0%, #ECFDF5 100%);
-      border: 1px solid var(--gold-border);
+      width: 46px;
+      height: 46px;
+      border-radius: 14px;
+      background: linear-gradient(145deg, rgba(212, 175, 55, 0.22), rgba(255, 255, 255, 0.06));
+      border: 1px solid rgba(212, 175, 55, 0.55);
       display: grid;
       place-items: center;
-      font-weight: 800;
-      color: var(--emerald);
-      font-size: 16px;
       flex-shrink: 0;
+      box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.2);
     }
     .brand h1 {
       margin: 0;
-      font-size: 18px;
-      font-weight: 700;
-      letter-spacing: -0.01em;
+      font-size: 20px;
+      font-weight: 750;
+      letter-spacing: -0.02em;
+      color: #FFFFFF;
     }
     .brand-sub {
       font-size: 13px;
-      color: var(--text-muted);
+      color: rgba(255, 255, 255, 0.76);
       margin-top: 2px;
-    }
-    .topbar-actions {
       display: flex;
       align-items: center;
-      gap: 8px;
+      gap: 6px;
       flex-wrap: wrap;
     }
+    .gold-tag {
+      display: inline-flex;
+      align-items: center;
+      padding: 1px 8px;
+      border-radius: 999px;
+      background: rgba(212, 175, 55, 0.2);
+      border: 1px solid rgba(212, 175, 55, 0.45);
+      color: #F6DC84;
+      font-size: 11.5px;
+      font-weight: 600;
+    }
 
-    /* Sync status button */
+    /* Sync pill in hero */
     .sync-pill {
       display: inline-flex;
       align-items: center;
       gap: 8px;
-      min-height: 40px;
-      padding: 0 14px;
+      min-height: 38px;
+      padding: 0 13px;
       border-radius: 999px;
-      border: 1px solid var(--border);
-      background: var(--bg-soft);
-      color: var(--text);
-      font-size: 13px;
+      border: 1px solid rgba(255, 255, 255, 0.20);
+      background: rgba(255, 255, 255, 0.10);
+      backdrop-filter: blur(10px);
+      -webkit-backdrop-filter: blur(10px);
+      color: #FFFFFF;
+      font-size: 12.5px;
       font-weight: 600;
       cursor: pointer;
-      transition: background 0.15s, border-color 0.15s;
+      transition: all 0.18s ease;
     }
-    .sync-pill:hover { border-color: var(--gold); background: var(--gold-bg); }
+    .sync-pill:hover {
+      background: rgba(255, 255, 255, 0.18);
+      border-color: rgba(212, 175, 55, 0.55);
+    }
     .sync-dot {
-      width: 9px;
-      height: 9px;
+      width: 8px;
+      height: 8px;
       border-radius: 50%;
-      background: var(--text-soft);
+      background: rgba(255, 255, 255, 0.55);
       flex-shrink: 0;
     }
-    .sync-pill.synced .sync-dot { background: var(--emerald); }
-    .sync-pill.syncing .sync-dot { background: var(--gold); animation: pulse 1s infinite; }
-    .sync-pill.error .sync-dot { background: var(--rose); }
+    .sync-pill.synced .sync-dot { background: #34D399; box-shadow: 0 0 8px rgba(52, 211, 153, 0.8); }
+    .sync-pill.syncing .sync-dot { background: #FBBF24; animation: pulse 1s infinite; }
+    .sync-pill.error .sync-dot { background: #FB7185; }
     @keyframes pulse { 0%, 100% { opacity: 1; } 50% { opacity: 0.35; } }
+
+    .hero-metrics {
+      display: grid;
+      grid-template-columns: 1.4fr 1fr 1fr;
+      gap: 10px;
+      margin-top: 16px;
+      padding-top: 14px;
+      border-top: 1px solid rgba(255, 255, 255, 0.12);
+    }
+    .hero-stat {
+      background: rgba(255, 255, 255, 0.07);
+      border: 1px solid rgba(255, 255, 255, 0.10);
+      border-radius: 13px;
+      padding: 10px 13px;
+    }
+    .hero-stat-label {
+      font-size: 11px;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: rgba(255, 255, 255, 0.65);
+      font-weight: 600;
+    }
+    .hero-stat-val {
+      font-size: 16px;
+      font-weight: 700;
+      color: #FFFFFF;
+      margin-top: 3px;
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 8px;
+    }
+    .hero-stat-val small {
+      font-size: 12px;
+      font-weight: 500;
+      color: #F6DC84;
+    }
+    .hero-bar {
+      width: 100%;
+      height: 6px;
+      background: rgba(255, 255, 255, 0.14);
+      border-radius: 999px;
+      overflow: hidden;
+      margin-top: 7px;
+    }
+    .hero-bar-fill {
+      height: 100%;
+      border-radius: 999px;
+      background: linear-gradient(90deg, #D4AF37, #F6DC84, #34D399);
+      transition: width 0.35s ease;
+    }
 
     /* Desktop Tabs */
     .desktop-tabs {
       display: flex;
-      gap: 8px;
+      gap: 6px;
       margin-bottom: 18px;
-      background: var(--bg-elevated);
+      background: var(--bg-card);
       padding: 6px;
-      border-radius: 14px;
+      border-radius: 16px;
       border: 1px solid var(--border);
-      box-shadow: var(--shadow-sm);
+      box-shadow: var(--shadow-xs);
     }
     .tab-btn {
       flex: 1;
@@ -164,32 +288,29 @@
       color: var(--text-muted);
       font-size: 14px;
       font-weight: 600;
-      border-radius: 10px;
+      border-radius: 11px;
       cursor: pointer;
-      transition: all 0.15s;
+      transition: all 0.18s ease;
       display: inline-flex;
       align-items: center;
       justify-content: center;
       gap: 8px;
     }
     .tab-btn.active {
-      background: var(--emerald);
+      background: var(--emerald-900);
       color: #FFFFFF;
-      box-shadow: 0 2px 8px rgba(15, 118, 110, 0.22);
+      box-shadow: 0 4px 12px rgba(11, 59, 54, 0.22);
     }
     .tab-btn:not(.active):hover { background: var(--bg-soft); color: var(--text); }
 
-    /* Mobile Bottom Tab Bar */
-    .mobile-nav {
-      display: none;
-    }
+    .mobile-nav { display: none; }
 
     /* Cards & Grids */
     .card {
-      background: var(--bg-elevated);
+      background: var(--bg-card);
       border: 1px solid var(--border);
-      border-radius: var(--radius-lg);
-      padding: 18px;
+      border-radius: var(--r-lg);
+      padding: 18px 20px;
       box-shadow: var(--shadow-sm);
       margin-bottom: 16px;
     }
@@ -203,8 +324,9 @@
     }
     .card-title {
       margin: 0;
-      font-size: 16px;
+      font-size: 16.5px;
       font-weight: 700;
+      letter-spacing: -0.01em;
     }
     .muted { color: var(--text-muted); font-size: 13px; }
 
@@ -219,48 +341,54 @@
       grid-template-columns: repeat(2, minmax(0, 1fr));
       gap: 14px;
     }
-    .grid-3 {
-      display: grid;
-      grid-template-columns: repeat(3, minmax(0, 1fr));
-      gap: 14px;
-    }
 
+    /* Priority Focus Cards */
     .focus-card {
-      background: var(--bg-elevated);
+      background: var(--bg-card);
       border: 1px solid var(--border);
-      border-radius: var(--radius-md);
-      padding: 14px;
+      border-radius: var(--r-lg);
+      padding: 14px 15px;
       box-shadow: var(--shadow-sm);
-      position: relative;
-      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      transition: transform 0.16s ease, box-shadow 0.16s ease;
     }
-    .focus-card::before {
-      content: "";
-      position: absolute;
-      top: 0; left: 0; right: 0;
-      height: 3px;
-      background: var(--gold);
+    .focus-card:hover { transform: translateY(-1px); box-shadow: var(--shadow-md); }
+    .focus-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
     }
-    .focus-card.emerald::before { background: var(--emerald); }
-    .focus-card.blue::before { background: var(--blue); }
-    .focus-card.purple::before { background: var(--purple); }
+    .focus-ico {
+      width: 34px;
+      height: 34px;
+      border-radius: 10px;
+      display: grid;
+      place-items: center;
+      flex-shrink: 0;
+    }
+    .focus-card.emerald .focus-ico { background: var(--emerald-bg); color: var(--emerald-700); border: 1px solid var(--emerald-border); }
+    .focus-card.gold .focus-ico { background: var(--gold-bg); color: var(--gold-700); border: 1px solid var(--gold-border); }
+    .focus-card.blue .focus-ico { background: var(--blue-bg); color: var(--blue); border: 1px solid var(--blue-border); }
+    .focus-card.purple .focus-ico { background: var(--purple-bg); color: var(--purple); border: 1px solid var(--purple-border); }
     .focus-kicker {
       font-size: 11px;
       font-weight: 700;
       text-transform: uppercase;
       letter-spacing: 0.05em;
       color: var(--text-soft);
-      margin-bottom: 4px;
     }
-    .focus-title { font-size: 15px; font-weight: 700; margin: 0 0 4px; }
-    .focus-desc { font-size: 12.5px; color: var(--text-muted); margin: 0; }
+    .focus-title { font-size: 15px; font-weight: 700; margin: 0; letter-spacing: -0.01em; }
+    .focus-desc { font-size: 12.5px; color: var(--text-muted); margin: 0; line-height: 1.4; }
 
     /* Chips & Controls */
     .chip-strip {
       display: flex;
       gap: 8px;
       overflow-x: auto;
-      padding-bottom: 4px;
+      padding: 2px 0 6px;
       scrollbar-width: none;
       -webkit-overflow-scrolling: touch;
     }
@@ -268,11 +396,11 @@
 
     .chip {
       flex: 0 0 auto;
-      min-height: 40px;
+      min-height: 38px;
       padding: 0 14px;
       border-radius: 999px;
       border: 1px solid var(--border);
-      background: var(--bg-elevated);
+      background: var(--bg-subtle);
       color: var(--text-muted);
       font-size: 13px;
       font-weight: 600;
@@ -280,25 +408,28 @@
       display: inline-flex;
       align-items: center;
       gap: 6px;
-      transition: all 0.15s;
+      transition: all 0.16s ease;
     }
+    .chip:hover { border-color: var(--border-strong); color: var(--text); }
     .chip.active {
-      background: var(--gold-bg);
-      border-color: var(--gold);
-      color: #7C5804;
+      background: var(--emerald-900);
+      border-color: var(--emerald-900);
+      color: #FFFFFF;
+      box-shadow: 0 3px 10px rgba(11, 59, 54, 0.18);
     }
-    .chip.emerald.active {
-      background: var(--emerald-bg);
-      border-color: var(--emerald);
-      color: var(--emerald);
+    .chip.gold-mode.active {
+      background: var(--gold-bg);
+      border-color: var(--gold-600);
+      color: var(--gold-700);
+      box-shadow: none;
     }
 
     .btn {
-      min-height: 42px;
+      min-height: 40px;
       padding: 0 14px;
-      border-radius: 10px;
+      border-radius: 11px;
       border: 1px solid var(--border-strong);
-      background: var(--bg-elevated);
+      background: var(--bg-card);
       color: var(--text);
       font-size: 13.5px;
       font-weight: 600;
@@ -306,27 +437,28 @@
       display: inline-flex;
       align-items: center;
       justify-content: center;
-      gap: 6px;
-      transition: all 0.15s;
+      gap: 7px;
+      transition: all 0.16s ease;
     }
     .btn:hover { background: var(--bg-soft); }
     .btn-primary {
-      background: var(--emerald);
-      border-color: var(--emerald);
+      background: var(--emerald-900);
+      border-color: var(--emerald-900);
       color: #FFFFFF;
     }
-    .btn-primary:hover { background: #0D645D; }
+    .btn-primary:hover { background: var(--emerald-800); }
     .btn-gold {
       background: var(--gold-bg);
       border-color: var(--gold-border);
-      color: #7C5804;
+      color: var(--gold-700);
     }
+    .btn-gold:hover { background: #FAF0D4; }
     .btn-danger {
       background: var(--rose-bg);
-      border-color: #FECDD3;
+      border-color: var(--rose-border);
       color: var(--rose);
     }
-    .btn-sm { min-height: 36px; padding: 0 10px; font-size: 12.5px; }
+    .btn-sm { min-height: 36px; padding: 0 12px; font-size: 12.5px; }
 
     /* Progress bar */
     .progress-wrap {
@@ -339,96 +471,128 @@
     }
     .progress-fill {
       height: 100%;
-      background: linear-gradient(90deg, var(--emerald), #14B8A6);
+      background: linear-gradient(90deg, var(--emerald-800), var(--emerald-600));
       border-radius: 999px;
-      transition: width 0.25s ease;
+      transition: width 0.3s ease;
+    }
+    .progress-fill.gold {
+      background: linear-gradient(90deg, var(--gold-600), var(--gold-500));
     }
 
-    /* Task list */
-    .task-list { display: flex; flex-direction: column; gap: 10px; }
+    /* Task list with custom checkbox */
+    .task-list { display: flex; flex-direction: column; gap: 9px; }
     .task-item {
       display: flex;
       align-items: flex-start;
       gap: 12px;
-      padding: 12px 14px;
-      border-radius: var(--radius-md);
+      padding: 13px 14px;
+      border-radius: var(--r-md);
       border: 1px solid var(--border);
-      background: #FFFEFC;
-      transition: border-color 0.15s, background 0.15s;
+      background: #FFFFFF;
+      transition: all 0.16s ease;
     }
+    .task-item:hover { border-color: var(--border-strong); }
     .task-item.done {
-      background: #F6F5F0;
-      opacity: 0.78;
+      background: var(--bg-subtle);
+      border-color: #EDE7DA;
     }
-    .task-check {
+    .check-btn {
       width: 24px;
       height: 24px;
-      margin: 2px 0 0;
-      accent-color: var(--emerald);
+      border-radius: 8px;
+      border: 2px solid var(--border-strong);
+      background: #FFFFFF;
+      color: #FFFFFF;
+      display: grid;
+      place-items: center;
       cursor: pointer;
       flex-shrink: 0;
+      margin-top: 2px;
+      padding: 0;
+      transition: all 0.16s ease;
+    }
+    .check-btn:hover { border-color: var(--emerald-700); }
+    .check-btn.checked {
+      background: var(--emerald-700);
+      border-color: var(--emerald-700);
+      box-shadow: 0 2px 8px rgba(15, 118, 110, 0.28);
     }
     .task-body { flex: 1; min-width: 0; }
     .task-meta {
       display: flex;
       flex-wrap: wrap;
       align-items: center;
-      gap: 6px;
+      gap: 7px;
       margin-bottom: 4px;
       font-size: 12px;
       color: var(--text-muted);
+    }
+    .time-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      color: var(--text-muted);
+      font-weight: 500;
     }
     .task-title {
       font-size: 14.5px;
       font-weight: 600;
       margin: 0;
       word-break: break-word;
+      color: var(--text);
     }
     .task-item.done .task-title { text-decoration: line-through; color: var(--text-soft); }
-    .task-note { font-size: 12.5px; color: var(--text-muted); margin-top: 3px; }
-    .task-actions { display: flex; gap: 4px; flex-shrink: 0; }
+    .task-note { font-size: 12.5px; color: var(--text-soft); margin-top: 3px; }
     .icon-btn {
-      width: 36px;
-      height: 36px;
-      border-radius: 8px;
+      width: 34px;
+      height: 34px;
+      border-radius: 9px;
       border: 1px solid transparent;
       background: transparent;
       color: var(--text-soft);
       cursor: pointer;
-      font-size: 15px;
       display: grid;
       place-items: center;
+      flex-shrink: 0;
+      transition: all 0.15s;
     }
-    .icon-btn:hover { background: var(--bg-soft); color: var(--text); }
+    .icon-btn:hover { background: var(--rose-bg); color: var(--rose); }
+    .icon-btn.neutral:hover { background: var(--bg-soft); color: var(--text); }
 
     /* Badges */
     .badge {
       display: inline-flex;
       align-items: center;
-      padding: 2px 8px;
+      gap: 4px;
+      padding: 2px 9px;
       border-radius: 999px;
       font-size: 11.5px;
       font-weight: 600;
       border: 1px solid transparent;
+      white-space: nowrap;
     }
-    .b-acad { background: var(--amber-bg); color: var(--amber); border-color: #FDE68A; }
-    .b-lang { background: var(--blue-bg); color: var(--blue); border-color: #BFDBFE; }
-    .b-ai { background: var(--emerald-bg); color: var(--emerald); border-color: var(--emerald-border); }
-    .b-port { background: var(--purple-bg); color: var(--purple); border-color: #DDD6FE; }
-    .b-olymp { background: var(--rose-bg); color: var(--rose); border-color: #FECDD3; }
-    .b-gold { background: var(--gold-bg); color: #7C5804; border-color: var(--gold-border); }
+    .b-acad { background: var(--amber-bg); color: var(--amber); border-color: var(--amber-border); }
+    .b-lang { background: var(--blue-bg); color: var(--blue); border-color: var(--blue-border); }
+    .b-ai { background: var(--emerald-bg); color: var(--emerald-700); border-color: var(--emerald-border); }
+    .b-port { background: var(--purple-bg); color: var(--purple); border-color: var(--purple-border); }
+    .b-olymp { background: var(--rose-bg); color: var(--rose); border-color: var(--rose-border); }
+    .b-gold { background: var(--gold-bg); color: var(--gold-700); border-color: var(--gold-border); }
     .b-neutral { background: var(--bg-soft); color: var(--text-muted); border-color: var(--border); }
 
     /* Forms */
     .form-grid {
       display: grid;
-      grid-template-columns: 1.5fr 1fr 1fr 1fr auto;
+      grid-template-columns: 1.6fr 1fr 1fr 1fr auto;
       gap: 8px;
       align-items: center;
+      background: var(--bg-subtle);
+      border: 1px solid var(--border);
+      padding: 10px;
+      border-radius: var(--r-md);
     }
     input[type="text"], input[type="password"], select, textarea {
       width: 100%;
-      min-height: 42px;
+      min-height: 40px;
       padding: 8px 12px;
       border-radius: 10px;
       border: 1px solid var(--border-strong);
@@ -436,106 +600,119 @@
       color: var(--text);
       font-family: inherit;
       font-size: 14px;
+      transition: border-color 0.15s, box-shadow 0.15s;
     }
-    textarea { min-height: 82px; resize: vertical; }
+    textarea { min-height: 78px; resize: vertical; }
     input:focus, select:focus, textarea:focus {
       outline: none;
-      border-color: var(--emerald);
+      border-color: var(--emerald-700);
       box-shadow: 0 0 0 3px rgba(15, 118, 110, 0.12);
     }
 
-    /* Collapsible */
+    /* Collapsible schedule */
     details.schedule-box {
-      background: var(--bg-soft);
+      background: var(--bg-card);
       border: 1px solid var(--border);
-      border-radius: var(--radius-md);
-      padding: 12px 14px;
+      border-radius: var(--r-lg);
+      padding: 14px 18px;
+      box-shadow: var(--shadow-xs);
     }
     details.schedule-box summary {
       cursor: pointer;
       font-weight: 700;
-      font-size: 14px;
+      font-size: 14.5px;
       list-style: none;
       display: flex;
       align-items: center;
       justify-content: space-between;
+      gap: 10px;
     }
+    details.schedule-box summary::-webkit-details-marker { display: none; }
     .sched-grid {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
-      gap: 8px;
-      margin-top: 12px;
+      grid-template-columns: repeat(auto-fit, minmax(215px, 1fr));
+      gap: 9px;
+      margin-top: 14px;
     }
     .sched-cell {
-      background: #FFFFFF;
+      background: var(--bg-subtle);
       border: 1px solid var(--border);
-      border-radius: 10px;
-      padding: 10px;
+      border-radius: 11px;
+      padding: 11px 12px;
       font-size: 12.5px;
+      color: var(--text-muted);
     }
-    .sched-cell strong { display: block; margin-bottom: 3px; color: var(--emerald); }
+    .sched-cell strong { display: block; margin-bottom: 3px; color: var(--emerald-800); font-size: 13px; }
 
     /* Track cards */
     .track-card {
-      background: var(--bg-elevated);
+      background: var(--bg-card);
       border: 1px solid var(--border);
-      border-radius: var(--radius-lg);
-      padding: 16px;
+      border-radius: var(--r-lg);
+      padding: 17px;
       box-shadow: var(--shadow-sm);
     }
     .track-years {
       display: grid;
       grid-template-columns: 1fr 1fr;
       gap: 10px;
-      margin-top: 10px;
+      margin-top: 12px;
     }
     .year-box {
-      background: var(--bg-soft);
-      border-radius: 10px;
-      padding: 10px 12px;
-      font-size: 12.5px;
-    }
-    .year-box strong { display: block; font-size: 12px; color: var(--gold); margin-bottom: 4px; }
-
-    /* Universities */
-    .uni-card {
-      background: var(--bg-elevated);
+      background: var(--bg-subtle);
       border: 1px solid var(--border);
-      border-radius: var(--radius-lg);
-      padding: 16px;
+      border-radius: 11px;
+      padding: 11px 12px;
+      font-size: 12.5px;
+      color: var(--text-muted);
+    }
+    .year-box strong { display: block; font-size: 11.5px; text-transform: uppercase; letter-spacing: 0.04em; color: var(--gold-700); margin-bottom: 4px; }
+
+    /* University cards */
+    .uni-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: var(--r-lg);
+      padding: 16px 17px;
       box-shadow: var(--shadow-sm);
       display: flex;
       flex-direction: column;
       gap: 10px;
+      transition: border-color 0.16s, box-shadow 0.16s;
     }
-    .uni-card.prio-main { border-color: var(--gold); box-shadow: 0 4px 14px rgba(184, 134, 11, 0.10); }
+    .uni-card.prio-main {
+      border-color: var(--gold-500);
+      background: linear-gradient(180deg, #FFFDF8 0%, #FFFFFF 45%);
+      box-shadow: 0 8px 22px rgba(184, 134, 11, 0.10);
+    }
     .uni-top {
       display: flex;
       justify-content: space-between;
       align-items: flex-start;
       gap: 10px;
     }
-    .uni-name { margin: 0; font-size: 16px; font-weight: 700; }
+    .uni-name { margin: 0; font-size: 16.5px; font-weight: 750; letter-spacing: -0.01em; }
     .uni-sub { font-size: 12.5px; color: var(--text-muted); margin-top: 2px; }
     .uni-stats {
       display: grid;
       grid-template-columns: 1fr 1fr;
       gap: 8px;
-      background: var(--bg-soft);
-      border-radius: 10px;
-      padding: 10px;
+      background: var(--bg-subtle);
+      border: 1px solid var(--border);
+      border-radius: 11px;
+      padding: 10px 11px;
       font-size: 12.5px;
     }
-    .uni-stats div span { display: block; font-size: 11px; color: var(--text-soft); }
+    .uni-stats div span { display: block; font-size: 11px; color: var(--text-soft); margin-bottom: 2px; }
     .uni-stats div strong { color: var(--text); }
-    .uni-note { font-size: 12.5px; color: var(--text-muted); margin: 0; }
+    .uni-note { font-size: 12.5px; color: var(--text-muted); margin: 0; line-height: 1.45; }
     .uni-footer {
       display: flex;
       align-items: center;
       justify-content: space-between;
       gap: 8px;
       margin-top: auto;
-      padding-top: 6px;
+      padding-top: 9px;
       border-top: 1px solid var(--border);
     }
 
@@ -543,7 +720,7 @@
     .table-wrap {
       overflow-x: auto;
       border: 1px solid var(--border);
-      border-radius: var(--radius-md);
+      border-radius: var(--r-md);
       background: #FFFFFF;
       -webkit-overflow-scrolling: touch;
     }
@@ -551,7 +728,7 @@
       width: 100%;
       border-collapse: collapse;
       font-size: 13px;
-      min-width: 780px;
+      min-width: 800px;
     }
     table.uni-table th, table.uni-table td {
       padding: 11px 12px;
@@ -561,7 +738,9 @@
     }
     table.uni-table th {
       background: var(--bg-soft);
-      font-size: 12px;
+      font-size: 11.5px;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
       color: var(--text-muted);
       font-weight: 700;
       white-space: nowrap;
@@ -578,27 +757,29 @@
 
     /* Roadmap stages */
     .stage-card {
-      background: var(--bg-elevated);
+      background: var(--bg-subtle);
       border: 1px solid var(--border);
-      border-radius: var(--radius-md);
-      padding: 14px 16px;
-      margin-bottom: 12px;
+      border-radius: var(--r-md);
+      padding: 14px 15px;
+      margin-bottom: 11px;
     }
     .stage-head {
       display: flex;
       justify-content: space-between;
       align-items: center;
+      flex-wrap: wrap;
       gap: 8px;
       margin-bottom: 10px;
     }
-    .stage-title { margin: 0; font-size: 15px; font-weight: 700; }
+    .stage-title { margin: 0; font-size: 14.5px; font-weight: 700; }
 
     /* Modal */
     .modal-backdrop {
       position: fixed;
       inset: 0;
-      background: rgba(28, 25, 23, 0.48);
-      backdrop-filter: blur(4px);
+      background: rgba(7, 42, 38, 0.45);
+      backdrop-filter: blur(6px);
+      -webkit-backdrop-filter: blur(6px);
       display: none;
       align-items: center;
       justify-content: center;
@@ -608,16 +789,16 @@
     .modal-backdrop.open { display: flex; }
     .modal {
       width: 100%;
-      max-width: 480px;
-      background: var(--bg-elevated);
+      max-width: 470px;
+      background: var(--bg-card);
       border: 1px solid var(--border);
-      border-radius: var(--radius-lg);
-      padding: 20px;
-      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.18);
+      border-radius: var(--r-xl);
+      padding: 22px;
+      box-shadow: 0 24px 60px rgba(7, 42, 38, 0.28);
       max-height: 90vh;
       overflow-y: auto;
     }
-    .modal h2 { margin: 0 0 6px; font-size: 18px; }
+    .modal h2 { margin: 0; font-size: 17.5px; display: flex; align-items: center; gap: 8px; }
     .field { margin-bottom: 12px; }
     .field label { display: block; font-size: 12.5px; font-weight: 600; color: var(--text-muted); margin-bottom: 5px; }
     .modal-actions {
@@ -626,23 +807,26 @@
       gap: 8px;
       margin-top: 14px;
     }
+
     .toast {
       position: fixed;
       left: 50%;
-      bottom: calc(82px + var(--safe-bottom));
-      transform: translateX(-50%) translateY(20px);
-      background: #1C1917;
+      bottom: calc(86px + var(--safe-bottom));
+      transform: translateX(-50%) translateY(16px);
+      background: var(--emerald-950);
       color: #FFFFFF;
-      padding: 10px 16px;
+      border: 1px solid rgba(212, 175, 55, 0.4);
+      padding: 10px 18px;
       border-radius: 999px;
       font-size: 13px;
       font-weight: 600;
       opacity: 0;
       pointer-events: none;
-      transition: all 0.2s;
+      transition: all 0.22s ease;
       z-index: 1100;
       max-width: 90vw;
       text-align: center;
+      box-shadow: 0 10px 25px rgba(7, 42, 38, 0.3);
     }
     .toast.show { opacity: 1; transform: translateX(-50%) translateY(0); }
 
@@ -652,42 +836,55 @@
       align-items: center;
       justify-content: space-between;
       gap: 10px;
-      margin-top: 20px;
+      margin-top: 18px;
       padding-top: 14px;
       border-top: 1px solid var(--border);
       font-size: 12.5px;
       color: var(--text-soft);
     }
 
-    /* Responsive Mobile */
+    /* Mobile Optimization */
     @media (max-width: 768px) {
-      body { padding-bottom: calc(86px + var(--safe-bottom)); }
-      .app-shell { padding: 12px 12px 20px; }
-      .topbar { padding: 14px; }
-      .brand h1 { font-size: 16px; }
+      body { padding-bottom: calc(88px + var(--safe-bottom)); }
+      .app-shell { padding: 12px 12px 18px; }
+      .hero { padding: 16px 16px 15px; border-radius: 20px; margin-bottom: 14px; }
+      .brand-mark { width: 40px; height: 40px; border-radius: 12px; }
+      .brand h1 { font-size: 17px; }
+      .brand-sub { font-size: 12px; }
+      .hero-metrics { grid-template-columns: 1fr 1fr; gap: 8px; margin-top: 13px; padding-top: 12px; }
+      .hero-metrics .hero-stat:first-child { grid-column: 1 / -1; }
       .desktop-tabs { display: none; }
-      .grid-4 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-      .grid-2, .grid-3, .track-years { grid-template-columns: 1fr; }
+      .card { padding: 15px; border-radius: 16px; }
+      .grid-4 { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+      .focus-card { padding: 12px; border-radius: 15px; gap: 6px; }
+      .focus-title { font-size: 14px; }
+      .focus-desc { font-size: 12px; }
+      .grid-2, .track-years { grid-template-columns: 1fr; }
       .form-grid { grid-template-columns: 1fr; }
       input[type="text"], input[type="password"], select, textarea { font-size: 16px; min-height: 44px; }
-      .btn, .chip { min-height: 44px; }
+      .btn, .chip { min-height: 42px; }
       .mobile-nav {
         position: fixed;
-        left: 0; right: 0; bottom: 0;
+        left: 12px;
+        right: 12px;
+        bottom: calc(10px + var(--safe-bottom));
         display: flex;
-        background: rgba(255, 255, 255, 0.96);
-        backdrop-filter: blur(12px);
-        border-top: 1px solid var(--border);
-        padding: 6px 10px calc(6px + var(--safe-bottom));
+        background: rgba(255, 255, 255, 0.92);
+        backdrop-filter: blur(18px);
+        -webkit-backdrop-filter: blur(18px);
+        border: 1px solid rgba(232, 224, 208, 0.95);
+        border-radius: 18px;
+        padding: 5px;
         z-index: 900;
-        gap: 6px;
+        gap: 4px;
+        box-shadow: 0 10px 30px rgba(7, 42, 38, 0.14);
       }
       .mobile-nav button {
         flex: 1;
-        min-height: 50px;
+        min-height: 48px;
         border: none;
         background: transparent;
-        border-radius: 12px;
+        border-radius: 13px;
         color: var(--text-muted);
         font-size: 11.5px;
         font-weight: 600;
@@ -697,58 +894,83 @@
         justify-content: center;
         gap: 3px;
         cursor: pointer;
+        transition: all 0.16s ease;
       }
-      .mobile-nav button .nav-ico { font-size: 18px; line-height: 1; }
       .mobile-nav button.active {
-        background: var(--emerald-bg);
-        color: var(--emerald);
+        background: var(--emerald-900);
+        color: #FFFFFF;
+        box-shadow: 0 4px 12px rgba(11, 59, 54, 0.24);
       }
     }
   </style>
 </head>
 <body>
   <div class="app-shell">
-    <header class="topbar">
-      <div class="brand">
-        <div class="brand-mark">AI</div>
-        <div>
-          <h1>Дорожная карта · ОАЭ и мир</h1>
-          <div class="brand-sub">План 2027–2028 · AI / CS · Стипендия 80–100%</div>
+    <header class="hero">
+      <div class="hero-inner">
+        <div class="hero-top">
+          <div class="brand">
+            <div class="brand-mark" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                <path d="M4 19L12 4L20 19" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+                <path d="M7.5 14H16.5" stroke="#D4AF37" stroke-width="2.2" stroke-linecap="round"/>
+                <circle cx="12" cy="4" r="1.8" fill="#D4AF37"/>
+              </svg>
+            </div>
+            <div>
+              <h1>Дорожная карта · ОАЭ</h1>
+              <div class="brand-sub">
+                <span>AI / CS · 2027–2028</span>
+                <span class="gold-tag">Грант 80–100%</span>
+              </div>
+            </div>
+          </div>
+
+          <button id="syncBtn" class="sync-pill" type="button" title="Настройки синхронизации через GitHub Gist">
+            <span class="sync-dot"></span>
+            <svg class="ico ico-sm" viewBox="0 0 24 24"><path d="M17.5 19H9a7 7 0 1 1 6.71-9h1.79a4.5 4.5 0 1 1 0 9Z"/></svg>
+            <span id="syncLabel">Локально</span>
+          </button>
         </div>
-      </div>
-      <div class="topbar-actions">
-        <button id="syncBtn" class="sync-pill" type="button" title="Настройки синхронизации через GitHub Gist">
-          <span class="sync-dot"></span>
-          <span id="syncLabel">Локально</span>
-        </button>
+
+        <div class="hero-metrics" id="heroMetrics"></div>
       </div>
     </header>
 
     <nav class="desktop-tabs" aria-label="Разделы">
-      <button class="tab-btn active" data-tab="sprints" type="button">⚡ Сейчас: спринты</button>
-      <button class="tab-btn" data-tab="tracks" type="button">🧭 Матрица треков</button>
-      <button class="tab-btn" data-tab="ambitions" type="button">🏛️ Амбиции: 11 вузов и карта</button>
+      <button class="tab-btn active" data-tab="sprints" type="button">
+        <svg class="ico" viewBox="0 0 24 24"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
+        Сейчас: спринты
+      </button>
+      <button class="tab-btn" data-tab="tracks" type="button">
+        <svg class="ico" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76"/></svg>
+        Матрица треков
+      </button>
+      <button class="tab-btn" data-tab="ambitions" type="button">
+        <svg class="ico" viewBox="0 0 24 24"><path d="M3 21h18"/><path d="M5 21V7l7-4 7 4v14"/><path d="M9 21v-6h6v6"/></svg>
+        Амбиции: 11 вузов и карта
+      </button>
     </nav>
 
     <main id="appRoot"></main>
 
     <footer class="footer-bar">
-      <span>Хранение: <code>localStorage</code> + опциональный приватный GitHub Gist</span>
-      <button id="resetBtn" class="btn btn-sm" type="button">Сбросить к исходному шаблону</button>
+      <span>Автосохранение: <code>localStorage</code> + приватный GitHub Gist</span>
+      <button id="resetBtn" class="btn btn-sm" type="button">Сбросить шаблон</button>
     </footer>
   </div>
 
   <nav class="mobile-nav" aria-label="Мобильная навигация">
     <button class="active" data-tab="sprints" type="button">
-      <span class="nav-ico">⚡</span>
+      <svg class="ico" viewBox="0 0 24 24"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
       <span>Спринты</span>
     </button>
     <button data-tab="tracks" type="button">
-      <span class="nav-ico">🧭</span>
+      <svg class="ico" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76"/></svg>
       <span>Треки</span>
     </button>
     <button data-tab="ambitions" type="button">
-      <span class="nav-ico">🏛️</span>
+      <svg class="ico" viewBox="0 0 24 24"><path d="M3 21h18"/><path d="M5 21V7l7-4 7 4v14"/><path d="M9 21v-6h6v6"/></svg>
       <span>Вузы и план</span>
     </button>
   </nav>
@@ -756,28 +978,33 @@
   <!-- Sync Modal -->
   <div id="syncModal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="syncModalTitle">
     <div class="modal">
-      <div class="card-header" style="margin-bottom:8px;">
-        <h2 id="syncModalTitle">☁️ Синхронизация (GitHub Gist)</h2>
-        <button id="closeSyncModal" class="icon-btn" type="button" aria-label="Закрыть">✕</button>
+      <div class="card-header" style="margin-bottom:10px;">
+        <h2 id="syncModalTitle">
+          <svg class="ico" viewBox="0 0 24 24"><path d="M17.5 19H9a7 7 0 1 1 6.71-9h1.79a4.5 4.5 0 1 1 0 9Z"/></svg>
+          Синхронизация (GitHub Gist)
+        </h2>
+        <button id="closeSyncModal" class="icon-btn neutral" type="button" aria-label="Закрыть">
+          <svg class="ico" viewBox="0 0 24 24"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>
+        </button>
       </div>
       <p class="muted" style="margin-top:0;">
-        Подключи приватный Gist, чтобы галочки, задачи и приоритеты вузов автоматически синхронизировались между iPhone и Mac. Токен хранится только локально в браузере этого устройства.
+        Подключи приватный Gist, чтобы галочки, задачи и приоритеты автоматически синхронизировались между iPhone и Mac. Токен хранится только локально в этом браузере.
       </p>
       <div class="field">
-        <label for="gistIdInput">Gist ID (из адресной строки gist.github.com)</label>
-        <input id="gistIdInput" type="text" placeholder="например, a1b2c3d4e5f67890..." autocomplete="off" />
+        <label for="gistIdInput">Gist ID (или полная ссылка на Gist)</label>
+        <input id="gistIdInput" type="text" placeholder="a1b2c3d4e5f67890..." autocomplete="off" />
       </div>
       <div class="field">
-        <label for="gistTokenInput">GitHub Personal Access Token (только право gist)</label>
+        <label for="gistTokenInput">GitHub Personal Access Token (право gist)</label>
         <input id="gistTokenInput" type="password" placeholder="ghp_..." autocomplete="off" />
       </div>
       <div class="field">
         <label for="gistFileInput">Имя файла внутри Gist</label>
         <input id="gistFileInput" type="text" value="uae_roadmap_data.json" autocomplete="off" />
       </div>
-      <div id="syncModalStatus" class="muted" style="margin-bottom:8px;"></div>
+      <div id="syncModalStatus" class="muted" style="margin-bottom:10px;"></div>
       <div class="modal-actions">
-        <button id="saveSyncBtn" class="btn btn-primary" type="button">Сохранить и синхронизировать</button>
+        <button id="saveSyncBtn" class="btn btn-primary" type="button">Сохранить и связать</button>
         <button id="pullSyncBtn" class="btn btn-gold" type="button">Загрузить из Gist</button>
         <button id="pushSyncBtn" class="btn" type="button">Отправить в Gist</button>
         <button id="disconnectSyncBtn" class="btn btn-danger" type="button">Отключить</button>
@@ -791,6 +1018,21 @@
   (() => {
     const STORAGE_KEY = 'uae_roadmap_emirates_v2';
     const GIST_CONFIG_KEY = 'uae_roadmap_gist_config_v1';
+
+    const ICONS = {
+      check: '<svg class="ico ico-sm" viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg>',
+      trash: '<svg class="ico ico-sm" viewBox="0 0 24 24"><path d="M3 6h18"/><path d="M19 6v14c0 1-1 2-2 2H7c-1 0-2-1-2-2V6"/><path d="M8 6V4c0-1 1-2 2-2h4c1 0 2 1 2 2v2"/></svg>',
+      calendar: '<svg class="ico ico-sm" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>',
+      clock: '<svg class="ico ico-sm" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>',
+      cpu: '<svg class="ico" viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="16" rx="2"/><rect x="9" y="9" width="6" height="6"/><path d="M15 2v2M15 20v2M9 2v2M9 20v2M2 15h2M20 15h2M2 9h2M20 9h2"/></svg>',
+      book: '<svg class="ico" viewBox="0 0 24 24"><path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H20v20H6.5a2.5 2.5 0 0 1 0-5H20"/></svg>',
+      globe: '<svg class="ico" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>',
+      layers: '<svg class="ico" viewBox="0 0 24 24"><polygon points="12 2 2 7 12 12 22 7 12 2"/><polyline points="2 17 12 22 22 17"/><polyline points="2 12 12 17 22 12"/></svg>',
+      plus: '<svg class="ico ico-sm" viewBox="0 0 24 24"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>',
+      chevron: '<svg class="ico ico-sm" viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg>',
+      award: '<svg class="ico" viewBox="0 0 24 24"><circle cx="12" cy="8" r="6"/><path d="M15.477 12.89 17 22l-5-3-5 3 1.523-9.11"/></svg>',
+      flag: '<svg class="ico" viewBox="0 0 24 24"><path d="M4 15s1-1 4-1 5 2 8 2 4-1 4-1V3s-1 1-4 1-5-2-8-2-4 1-4 1z"/><line x1="4" y1="22" x2="4" y2="15"/></svg>'
+    };
 
     const TRACKS = {
       acad: { id: 'acad', name: 'Академия', badge: 'b-acad', y2027: 'ОГЭ на отлично, переход в IT-профиль, сохранение физики до 11 класса, средний балл 98%+.', y2028: 'Удержание аттестата ~5.0 (98%+) без просадок по непрофильным предметам + эквивалентность.' },
@@ -920,7 +1162,7 @@
           {
             id: 'w1',
             label: 'Нед 1 · 4–10 янв',
-            dates: '4–10 января 2027 (каникулы · мягкий разгон)',
+            dates: '4–10 января 2027 · каникулы и мягкий разгон',
             note: 'Стартовая неделя после отдыха: настраиваем ритм, освежаем PyTorch и делаем диагностику IELTS.',
             tasks: [
               { id: 't101', day: 'Пн 4 янв', time: '11:00–12:30', track: 'ai', title: 'PyTorch: тензоры, autograd и базовый training loop', note: 'Повторить практику на чистом ноутбуке', done: false },
@@ -932,7 +1174,7 @@
           {
             id: 'w2',
             label: 'Нед 2 · 11–17 янв',
-            dates: '11–17 января 2027 (тестовая учебная неделя)',
+            dates: '11–17 января 2027 · тестовая учебная неделя',
             note: 'Синхронизирована с Google Календарём (7–8 ч/нед с учётом дороги, лицея, тхэквондо, ЦПМ и Т-Банка).',
             tasks: [
               { id: 't201', day: 'Пн 11 янв', time: '17:00–18:00', track: 'acad', title: 'ОГЭ: точечная отработка слабых номеров', note: '1–2 проблемных задания до тренировки', done: false },
@@ -959,7 +1201,7 @@
           {
             id: 'w4',
             label: 'Нед 4 · 25–31 янв',
-            dates: '25–31 января 2027 (итоги месяца)',
+            dates: '25–31 января 2027 · итоги месяца',
             note: 'Ретроспектива января: проверяем нагрузку и корректируем сетку на февраль.',
             tasks: [
               { id: 't401', day: 'Пн 25 янв', time: '17:00–18:00', track: 'acad', title: 'ОГЭ: контрольный мини-вариант', note: 'Проверка прогресса за январь', done: false },
@@ -1050,7 +1292,6 @@
     let appData = loadLocalData();
     let gistConfig = loadGistConfig();
     let syncTimer = null;
-    let syncState = gistConfig.gistId && gistConfig.token ? 'idle' : 'local';
     let lastSyncTime = '';
 
     const ui = {
@@ -1064,6 +1305,7 @@
     };
 
     const $root = document.getElementById('appRoot');
+    const $heroMetrics = document.getElementById('heroMetrics');
     const $syncBtn = document.getElementById('syncBtn');
     const $syncLabel = document.getElementById('syncLabel');
     const $syncModal = document.getElementById('syncModal');
@@ -1074,7 +1316,7 @@
       $toast.textContent = msg;
       $toast.classList.add('show');
       clearTimeout(showToast._t);
-      showToast._t = setTimeout(() => $toast.classList.remove('show'), 2600);
+      showToast._t = setTimeout(() => $toast.classList.remove('show'), 2500);
     }
 
     function esc(str) {
@@ -1086,7 +1328,6 @@
     }
 
     function updateSyncPill(state, text) {
-      syncState = state;
       $syncBtn.className = 'sync-pill ' + (state === 'synced' ? 'synced' : state === 'syncing' ? 'syncing' : state === 'error' ? 'error' : '');
       $syncLabel.textContent = text;
     }
@@ -1097,7 +1338,7 @@
       if (triggerRemote && gistConfig.gistId && gistConfig.token) {
         updateSyncPill('syncing', 'Сохранение...');
         clearTimeout(syncTimer);
-        syncTimer = setTimeout(() => pushToGist(true), 1200);
+        syncTimer = setTimeout(() => pushToGist(true), 1100);
       }
     }
 
@@ -1109,10 +1350,7 @@
       updateSyncPill('syncing', 'Синхронизация...');
       try {
         const res = await fetch(`https://api.github.com/gists/${encodeURIComponent(gistConfig.gistId)}`, {
-          headers: {
-            'Authorization': `Bearer ${gistConfig.token}`,
-            'Accept': 'application/vnd.github+json'
-          },
+          headers: { 'Authorization': `Bearer ${gistConfig.token}`, 'Accept': 'application/vnd.github+json' },
           cache: 'no-store'
         });
         if (!res.ok) throw new Error(`HTTP ${res.status}`);
@@ -1122,11 +1360,9 @@
         if (!fileObj || !fileObj.content) throw new Error('Файл в Gist не найден');
 
         const remote = JSON.parse(fileObj.content);
-        const remoteEmpty = !remote || !remote.weeks;
-
-        if (remoteEmpty) {
+        if (!remote || !remote.weeks) {
           await pushToGist(true);
-          if (!silent) showToast('Gist был пуст — отправили твои локальные данные');
+          if (!silent) showToast('Gist был пуст — отправили локальные данные');
           return;
         }
 
@@ -1169,11 +1405,7 @@
             'Accept': 'application/vnd.github+json',
             'Content-Type': 'application/json'
           },
-          body: JSON.stringify({
-            files: {
-              [fname]: { content: JSON.stringify(appData, null, 2) }
-            }
-          })
+          body: JSON.stringify({ files: { [fname]: { content: JSON.stringify(appData, null, 2) } } })
         });
         if (!res.ok) throw new Error(`HTTP ${res.status}`);
         lastSyncTime = new Date().toLocaleTimeString('ru-RU', { hour: '2-digit', minute: '2-digit' });
@@ -1187,25 +1419,18 @@
 
     function exportWeekICS(week) {
       const monthMap = { 'янв': '01', 'фев': '02', 'мар': '03', 'апр': '04', 'май': '05', 'июн': '06' };
-      const lines = [
-        'BEGIN:VCALENDAR',
-        'VERSION:2.0',
-        'PRODID:-//UAE Roadmap//Sprint Export//RU',
-        'CALSCALE:GREGORIAN'
-      ];
+      const lines = ['BEGIN:VCALENDAR', 'VERSION:2.0', 'PRODID:-//UAE Roadmap//Sprint Export//RU', 'CALSCALE:GREGORIAN'];
       week.tasks.forEach((t, idx) => {
         const dayMatch = (t.day || '').match(/(\d{1,2})\s+([а-я]+)/i);
         const timeMatch = (t.time || '').match(/(\d{2}):(\d{2})\s*[–-]\s*(\d{2}):(\d{2})/);
         if (!dayMatch || !timeMatch) return;
         const dd = dayMatch[1].padStart(2, '0');
         const mm = monthMap[dayMatch[2].toLowerCase().slice(0, 3)] || '01';
-        const dtStart = `2027${mm}${dd}T${timeMatch[1]}${timeMatch[2]}00`;
-        const dtEnd = `2027${mm}${dd}T${timeMatch[3]}${timeMatch[4]}00`;
         lines.push(
           'BEGIN:VEVENT',
           `UID:${week.id}-${t.id || idx}@uae-roadmap`,
-          `DTSTART;TZID=Europe/Moscow:${dtStart}`,
-          `DTEND;TZID=Europe/Moscow:${dtEnd}`,
+          `DTSTART;TZID=Europe/Moscow:2027${mm}${dd}T${timeMatch[1]}${timeMatch[2]}00`,
+          `DTEND;TZID=Europe/Moscow:2027${mm}${dd}T${timeMatch[3]}${timeMatch[4]}00`,
           `SUMMARY:${(t.title || '').replace(/,/g, '\\,')}`,
           `DESCRIPTION:${(t.note || '').replace(/,/g, '\\,')}`,
           'END:VEVENT'
@@ -1220,6 +1445,45 @@
       a.click();
       URL.revokeObjectURL(url);
       showToast('Файл .ics скачан');
+    }
+
+    function getOverallStats() {
+      let total = 0, done = 0;
+      appData.weeks.forEach(w => w.tasks.forEach(t => { total++; if (t.done) done++; }));
+      appData.stages.forEach(s => s.items.forEach(i => { total++; if (i.done) done++; }));
+      const pct = total ? Math.round((done / total) * 100) : 0;
+      const deadline = new Date('2028-11-01T00:00:00');
+      const daysLeft = Math.max(0, Math.ceil((deadline - new Date()) / 86400000));
+      const mainUnis = UNIVERSITIES.filter(u => (appData.priorities[u.id] || u.defaultPrio) === 'main').length;
+      return { total, done, pct, daysLeft, mainUnis };
+    }
+
+    function renderHeroMetrics() {
+      const st = getOverallStats();
+      $heroMetrics.innerHTML = `
+        <div class="hero-stat">
+          <div class="hero-stat-label">Общий прогресс плана</div>
+          <div class="hero-stat-val">
+            <span>${st.pct}%</span>
+            <small>${st.done} из ${st.total} задач</small>
+          </div>
+          <div class="hero-bar"><div class="hero-bar-fill" style="width:${st.pct}%"></div></div>
+        </div>
+        <div class="hero-stat">
+          <div class="hero-stat-label">До Early Action (MBZUAI)</div>
+          <div class="hero-stat-val">
+            <span>${st.daysLeft} дн.</span>
+            <small>1 ноя 2028</small>
+          </div>
+        </div>
+        <div class="hero-stat">
+          <div class="hero-stat-label">Главные вузы</div>
+          <div class="hero-stat-val">
+            <span>${st.mainUnis} из ${UNIVERSITIES.length}</span>
+            <small>98%+ · 7.5 IELTS</small>
+          </div>
+        </div>
+      `;
     }
 
     function getTrackStats(trackId) {
@@ -1242,24 +1506,36 @@
       return `
         <section class="grid-4">
           <div class="focus-card emerald">
-            <div class="focus-kicker">Приоритет 1 · AI/ML</div>
+            <div class="focus-head">
+              <div class="focus-ico">${ICONS.cpu}</div>
+              <span class="focus-kicker">AI / ML</span>
+            </div>
             <p class="focus-title">PyTorch сейчас</p>
             <p class="focus-desc">Тензоры, autograd, DataLoader, training loop + задачи Т-Банка.</p>
           </div>
-          <div class="focus-card">
-            <div class="focus-kicker">Приоритет 2 · Академия</div>
+          <div class="focus-card gold">
+            <div class="focus-head">
+              <div class="focus-ico">${ICONS.book}</div>
+              <span class="focus-kicker">Академия</span>
+            </div>
             <p class="focus-title">ОГЭ + физика</p>
-            <p class="focus-desc">Отлично на ОГЭ, переход в IT-профиль и сохранение физики до 11 кл.</p>
+            <p class="focus-desc">Отлично на ОГЭ, переход в IT-профиль и физика до 11 кл.</p>
           </div>
           <div class="focus-card blue">
-            <div class="focus-kicker">Приоритет 3 · Язык</div>
+            <div class="focus-head">
+              <div class="focus-ico">${ICONS.globe}</div>
+              <span class="focus-kicker">Язык</span>
+            </div>
             <p class="focus-title">IELTS 7.5+ очно</p>
-            <p class="focus-desc">Еженедельные пробники по таймеру. Цель сдачи — осень 2027.</p>
+            <p class="focus-desc">Пробники по таймеру каждую неделю. Сдача — осень 2027.</p>
           </div>
           <div class="focus-card purple">
-            <div class="focus-kicker">Приоритет 4 · Портфолио</div>
+            <div class="focus-head">
+              <div class="focus-ico">${ICONS.layers}</div>
+              <span class="focus-kicker">Портфолио</span>
+            </div>
             <p class="focus-title">peremena → MVP</p>
-            <p class="focus-desc">Живой сервис с пользователями и чистым GitHub для заявок.</p>
+            <p class="focus-desc">Живой школьный сервис с пользователями и чистым GitHub.</p>
           </div>
         </section>
 
@@ -1269,7 +1545,9 @@
               <h2 class="card-title">Недельные спринты (7–8 ч/нед)</h2>
               <div class="muted">${esc(week.dates)}</div>
             </div>
-            <button id="exportIcsBtn" class="btn btn-gold btn-sm" type="button">📅 Экспорт в .ics</button>
+            <button id="exportIcsBtn" class="btn btn-gold btn-sm" type="button">
+              ${ICONS.calendar} Экспорт в .ics
+            </button>
           </div>
 
           <div class="chip-strip" style="margin-bottom:14px;">
@@ -1281,8 +1559,8 @@
           </div>
 
           <div style="display:flex;justify-content:space-between;align-items:center;font-size:13px;font-weight:600;">
-            <span>Прогресс недели: ${done} из ${total}</span>
-            <span style="color:var(--emerald);">${pct}%</span>
+            <span>Выполнено в спринте: ${done} из ${total}</span>
+            <span style="color:var(--emerald-700);">${pct}%</span>
           </div>
           <div class="progress-wrap"><div class="progress-fill" style="width:${pct}%"></div></div>
 
@@ -1291,18 +1569,18 @@
               const tr = TRACKS[t.track] || TRACKS.ai;
               return `
                 <div class="task-item ${t.done ? 'done' : ''}">
-                  <input class="task-check" type="checkbox" data-toggle-task="${t.id}" ${t.done ? 'checked' : ''} aria-label="Отметить задачу" />
+                  <button class="check-btn ${t.done ? 'checked' : ''}" data-toggle-task="${t.id}" type="button" aria-label="Отметить задачу">
+                    ${t.done ? ICONS.check : ''}
+                  </button>
                   <div class="task-body">
                     <div class="task-meta">
                       <span class="badge ${tr.badge}">${esc(tr.name)}</span>
-                      <span><strong>${esc(t.day)}</strong> · ${esc(t.time)}</span>
+                      <span class="time-pill">${ICONS.clock} <strong>${esc(t.day)}</strong> · ${esc(t.time)}</span>
                     </div>
                     <p class="task-title">${esc(t.title)}</p>
                     ${t.note ? `<div class="task-note">${esc(t.note)}</div>` : ''}
                   </div>
-                  <div class="task-actions">
-                    <button class="icon-btn" data-del-task="${t.id}" type="button" title="Удалить">🗑️</button>
-                  </div>
+                  <button class="icon-btn" data-del-task="${t.id}" type="button" title="Удалить">${ICONS.trash}</button>
                 </div>
               `;
             }).join('') : `<p class="muted">В этой неделе пока нет задач — добавь первую ниже.</p>`}
@@ -1310,12 +1588,12 @@
 
           <form id="addTaskForm" class="form-grid" style="margin-top:16px;">
             <input name="title" type="text" placeholder="Новая задача спринта..." required />
-            <input name="day" type="text" placeholder="День (напр. Чт 14 янв)" />
+            <input name="day" type="text" placeholder="День (Чт 14 янв)" />
             <input name="time" type="text" placeholder="Время (17:00–18:00)" />
             <select name="track">
               ${Object.values(TRACKS).map(tr => `<option value="${tr.id}">${esc(tr.name)}</option>`).join('')}
             </select>
-            <button class="btn btn-primary" type="submit">+ Добавить</button>
+            <button class="btn btn-primary" type="submit">${ICONS.plus} Добавить</button>
           </form>
 
           <div style="margin-top:14px;">
@@ -1326,14 +1604,14 @@
 
         <details class="schedule-box">
           <summary>
-            <span>🗓️ Базовая учебная сетка с учётом дороги и секций</span>
-            <span class="muted">нажми, чтобы раскрыть</span>
+            <span style="display:inline-flex;align-items:center;gap:8px;">${ICONS.calendar} Базовая учебная сетка с учётом дороги и секций</span>
+            <span class="muted" style="display:inline-flex;align-items:center;gap:4px;">Раскрыть ${ICONS.chevron}</span>
           </summary>
           <div class="sched-grid">
             <div class="sched-cell"><strong>Понедельник</strong>17:00–18:00 · ОГЭ (1 ч) до тхэквондо, оставляем буфер на ДЗ.</div>
             <div class="sched-cell"><strong>Вторник</strong>18:00–19:30 · Портфолио peremena (1.5 ч) до занятия с Антоном.</div>
             <div class="sched-cell"><strong>Среда</strong>17:00–18:30 · PyTorch и Т-Банк (1.5 ч) на свежую голову.</div>
-            <div class="sched-cell"><strong>Четверг</strong>Свободный буфер под школьные контрольные и отдых.</div>
+            <div class="sched-cell"><strong>Четверг</strong>Свободный буфер под школьные контрольные и восстановление.</div>
             <div class="sched-cell"><strong>Пятница</strong>17:15–18:15 · IELTS Writing/Speaking (1 ч) сразу после репетитора.</div>
             <div class="sched-cell"><strong>Суббота</strong>11:00–13:00 · Пробник IELTS (2 ч) до обеда и выезда в ЦПМ.</div>
             <div class="sched-cell"><strong>Воскресенье</strong>18:00–19:00 · Гибкий слот (PyTorch / ретро) — можно отдыхать после Т-Банка.</div>
@@ -1346,7 +1624,7 @@
       return `
         <section class="card" style="margin-bottom:14px;">
           <h2 class="card-title">Матрица 5 треков подготовки (2027–2028)</h2>
-          <p class="muted" style="margin:4px 0 0;">Прогресс считается автоматически из твоих недельных спринтов и чек-листа этапов.</p>
+          <p class="muted" style="margin:4px 0 0;">Прогресс по каждому треку обновляется автоматически из спринтов и 6-этапной карты.</p>
         </section>
         <section class="grid-2">
           ${Object.values(TRACKS).map(tr => {
@@ -1355,7 +1633,7 @@
               <div class="track-card">
                 <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;">
                   <span class="badge ${tr.badge}">${esc(tr.name)}</span>
-                  <strong style="font-size:13px;color:var(--emerald);">${st.done}/${st.total} · ${st.pct}%</strong>
+                  <strong style="font-size:13px;color:var(--emerald-700);">${st.done}/${st.total} · ${st.pct}%</strong>
                 </div>
                 <div class="progress-wrap"><div class="progress-fill" style="width:${st.pct}%"></div></div>
                 <div class="track-years">
@@ -1377,7 +1655,7 @@
 
     function renderAmbitions() {
       const prioOrder = { main: 0, shortlist: 1, backup: 2 };
-      const prioLabels = { main: '⭐ Главный', shortlist: '📌 Шорт-лист', backup: '🛡️ Запасной' };
+      const prioLabels = { main: 'Главный', shortlist: 'Шорт-лист', backup: 'Запасной' };
 
       let list = UNIVERSITIES.filter(u => {
         if (ui.regionFilter !== 'all' && u.region !== ui.regionFilter) return false;
@@ -1402,22 +1680,22 @@
       return `
         <section class="grid-4">
           <div class="focus-card emerald">
-            <div class="focus-kicker">Всего в базе</div>
+            <div class="focus-head"><div class="focus-ico">${ICONS.globe}</div><span class="focus-kicker">База</span></div>
             <p class="focus-title">${UNIVERSITIES.length} вузов</p>
             <p class="focus-desc">ОАЭ (6), Катар (2), Сингапур, Гонконг, Саудовская Аравия.</p>
           </div>
-          <div class="focus-card">
-            <div class="focus-kicker">Главные цели</div>
-            <p class="focus-title">${mainCount} вуза</p>
-            <p class="focus-desc">Отмечены приоритетом «Главный».</p>
+          <div class="focus-card gold">
+            <div class="focus-head"><div class="focus-ico">${ICONS.award}</div><span class="focus-kicker">Приоритет</span></div>
+            <p class="focus-title">${mainCount} главных</p>
+            <p class="focus-desc">Фокусные цели с максимальным совпадением профиля.</p>
           </div>
           <div class="focus-card blue">
-            <div class="focus-kicker">100% + жизнь</div>
-            <p class="focus-title">${fullLivingCount} вариантов</p>
-            <p class="focus-desc">Полные merit-пакеты и need-based гранты.</p>
+            <div class="focus-head"><div class="focus-ico">${ICONS.layers}</div><span class="focus-kicker">Покрытие</span></div>
+            <p class="focus-title">${fullLivingCount} полных</p>
+            <p class="focus-desc">Покрывают до 100% обучения вместе с проживанием.</p>
           </div>
           <div class="focus-card purple">
-            <div class="focus-kicker">Первый дедлайн</div>
+            <div class="focus-head"><div class="focus-ico">${ICONS.flag}</div><span class="focus-kicker">Старт подачи</span></div>
             <p class="focus-title">1 ноя 2028</p>
             <p class="focus-desc">Early Action MBZUAI и ED1 NYU Abu Dhabi.</p>
           </div>
@@ -1426,16 +1704,16 @@
         <section class="card">
           <div class="card-header">
             <div>
-              <h2 class="card-title">Статистика по всем 11 вузам (стипендия 80–100%)</h2>
-              <div class="muted">Целевые цифры под весь список: аттестат 98%+, IELTS 7.5+ очно, SAT 1450+ (Math 750–800).</div>
+              <h2 class="card-title">Шорт-лист из 11 вузов (грант 80–100%)</h2>
+              <div class="muted">Единый ориентир: аттестат 98%+, IELTS 7.5+ очно, SAT 1450+ (Math 750–800).</div>
             </div>
-            <div style="display:flex;gap:6px;flex-wrap:wrap;">
-              <button class="chip emerald ${ui.uniView === 'cards' ? 'active' : ''}" data-uniview="cards" type="button">Карточки</button>
-              <button class="chip emerald ${ui.uniView === 'table' ? 'active' : ''}" data-uniview="table" type="button">Таблица</button>
+            <div style="display:flex;gap:6px;">
+              <button class="chip ${ui.uniView === 'cards' ? 'active' : ''}" data-uniview="cards" type="button">Карточки</button>
+              <button class="chip ${ui.uniView === 'table' ? 'active' : ''}" data-uniview="table" type="button">Таблица</button>
             </div>
           </div>
 
-          <div class="chip-strip" style="margin-bottom:8px;">
+          <div class="chip-strip" style="margin-bottom:6px;">
             ${[
               ['all', 'Все регионы'],
               ['abudhabi', 'Абу-Даби (4)'],
@@ -1455,10 +1733,10 @@
                 ['full_tuition', '100% обучение'],
                 ['need_based', 'Need-based']
               ].map(([val, lbl]) => `
-                <button class="chip emerald ${ui.grantFilter === val ? 'active' : ''}" data-grant="${val}" type="button">${lbl}</button>
+                <button class="chip gold-mode ${ui.grantFilter === val ? 'active' : ''}" data-grant="${val}" type="button">${lbl}</button>
               `).join('')}
             </div>
-            <select id="uniSortSelect" style="width:auto;min-width:190px;">
+            <select id="uniSortSelect" style="width:auto;min-width:195px;">
               <option value="priority" ${ui.sortBy === 'priority' ? 'selected' : ''}>Сортировка: Приоритет</option>
               <option value="qs" ${ui.sortBy === 'qs' ? 'selected' : ''}>Сортировка: Рейтинг QS</option>
               <option value="deadline" ${ui.sortBy === 'deadline' ? 'selected' : ''}>Сортировка: Дедлайн</option>
@@ -1483,10 +1761,17 @@
                       <div><span>Стипендия</span><strong>${esc(u.grantLabel)}</strong></div>
                       <div><span>Дедлайн</span><strong>${esc(u.deadlineLabel)}</strong></div>
                     </div>
+                    <div>
+                      <div style="display:flex;justify-content:space-between;font-size:11.5px;color:var(--text-soft);margin-bottom:3px;">
+                        <span>Полнота покрытия</span>
+                        <strong style="color:var(--gold-700);">${u.coverageScore}%</strong>
+                      </div>
+                      <div class="progress-wrap" style="height:5px;margin:0;"><div class="progress-fill gold" style="width:${u.coverageScore}%"></div></div>
+                    </div>
                     <p class="uni-note"><strong>Пороги:</strong> ${esc(u.reqs)}</p>
                     <p class="uni-note">${esc(u.note)}</p>
                     <div class="uni-footer">
-                      <span class="muted">Приоритет:</span>
+                      <span class="muted">Приоритет</span>
                       <select data-prio-uni="${u.id}" style="width:auto;min-height:36px;padding:4px 10px;font-size:13px;">
                         ${Object.entries(prioLabels).map(([k, v]) => `<option value="${k}" ${pr === k ? 'selected' : ''}>${v}</option>`).join('')}
                       </select>
@@ -1538,7 +1823,7 @@
           <div class="card-header">
             <div>
               <h2 class="card-title">Двухлетняя дорожная карта (6 этапов)</h2>
-              <div class="muted">Отмечай ключевые вехи по мере прохождения 9–11 классов.</div>
+              <div class="muted">Отмечай вехи по мере прохождения 9–11 классов.</div>
             </div>
           </div>
           <div class="chip-strip" style="margin-bottom:14px;">
@@ -1562,13 +1847,15 @@
                   ${visibleItems.map(it => {
                     const tr = TRACKS[it.track] || TRACKS.ai;
                     return `
-                      <label class="task-item ${it.done ? 'done' : ''}" style="cursor:pointer;">
-                        <input class="task-check" type="checkbox" data-toggle-stage="${s.id}:${it.id}" ${it.done ? 'checked' : ''} />
+                      <div class="task-item ${it.done ? 'done' : ''}" style="cursor:pointer;" data-toggle-stage-row="${s.id}:${it.id}">
+                        <button class="check-btn ${it.done ? 'checked' : ''}" data-toggle-stage="${s.id}:${it.id}" type="button" aria-label="Отметить веху">
+                          ${it.done ? ICONS.check : ''}
+                        </button>
                         <div class="task-body">
                           <div class="task-meta"><span class="badge ${tr.badge}">${esc(tr.name)}</span></div>
                           <p class="task-title">${esc(it.text)}</p>
                         </div>
-                      </label>
+                      </div>
                     `;
                   }).join('')}
                 </div>
@@ -1580,6 +1867,7 @@
     }
 
     function render() {
+      renderHeroMetrics();
       document.querySelectorAll('[data-tab]').forEach(btn => {
         btn.classList.toggle('active', btn.dataset.tab === ui.activeTab);
       });
@@ -1604,11 +1892,11 @@
         });
       }
 
-      $root.querySelectorAll('[data-toggle-task]').forEach(chk => {
-        chk.addEventListener('change', () => {
+      $root.querySelectorAll('[data-toggle-task]').forEach(btn => {
+        btn.addEventListener('click', () => {
           const week = appData.weeks.find(w => w.id === ui.activeWeekId) || appData.weeks[0];
-          const task = week.tasks.find(t => t.id === chk.dataset.toggleTask);
-          if (task) { task.done = chk.checked; saveLocal(); render(); }
+          const task = week.tasks.find(t => t.id === btn.dataset.toggleTask);
+          if (task) { task.done = !task.done; saveLocal(); render(); }
         });
       });
 
@@ -1676,17 +1964,16 @@
       $root.querySelectorAll('[data-stagetrack]').forEach(btn => {
         btn.addEventListener('click', () => { ui.stageTrackFilter = btn.dataset.stagetrack; render(); });
       });
-      $root.querySelectorAll('[data-toggle-stage]').forEach(chk => {
-        chk.addEventListener('change', () => {
-          const [sid, iid] = chk.dataset.toggleStage.split(':');
+      $root.querySelectorAll('[data-toggle-stage-row]').forEach(row => {
+        row.addEventListener('click', () => {
+          const [sid, iid] = row.dataset.toggleStageRow.split(':');
           const stage = appData.stages.find(s => s.id === sid);
           const item = stage?.items.find(i => i.id === iid);
-          if (item) { item.done = chk.checked; saveLocal(); render(); }
+          if (item) { item.done = !item.done; saveLocal(); render(); }
         });
       });
     }
 
-    // Navigation
     document.querySelectorAll('[data-tab]').forEach(btn => {
       btn.addEventListener('click', () => {
         ui.activeTab = btn.dataset.tab;
@@ -1695,7 +1982,6 @@
       });
     });
 
-    // Reset
     document.getElementById('resetBtn').addEventListener('click', () => {
       if (!confirm('Сбросить все галочки, задачи и приоритеты к исходному шаблону?')) return;
       appData = buildDefaultData();
@@ -1704,7 +1990,6 @@
       showToast('Шаблон восстановлен');
     });
 
-    // Sync Modal
     function openSyncModal() {
       document.getElementById('gistIdInput').value = gistConfig.gistId || '';
       document.getElementById('gistTokenInput').value = gistConfig.token || '';
@@ -1732,10 +2017,7 @@
 
     document.getElementById('saveSyncBtn').addEventListener('click', async () => {
       const cfg = readSyncInputs();
-      if (!cfg.gistId || !cfg.token) {
-        showToast('Заполни Gist ID и Token');
-        return;
-      }
+      if (!cfg.gistId || !cfg.token) { showToast('Заполни Gist ID и Token'); return; }
       gistConfig = cfg;
       localStorage.setItem(GIST_CONFIG_KEY, JSON.stringify(gistConfig));
       closeSyncModal();
@@ -1768,14 +2050,12 @@
       showToast('Синхронизация отключена');
     });
 
-    // Auto-pull on return to app
     document.addEventListener('visibilitychange', () => {
       if (document.visibilityState === 'visible' && gistConfig.gistId && gistConfig.token) {
         pullFromGist(true);
       }
     });
 
-    // Register Service Worker
     if ('serviceWorker' in navigator) {
       window.addEventListener('load', () => {
         navigator.serviceWorker.register('./sw.js').catch(() => {});
