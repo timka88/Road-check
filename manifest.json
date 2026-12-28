@@ -1,0 +1,20 @@
+{
+  "name": "Дорожная карта поступления (ОАЭ и мир)",
+  "short_name": "UAE Roadmap",
+  "description": "Трекер спринтов, треков и поступления на AI/CS с грантом 80–100%",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#FAF8F4",
+  "theme_color": "#FAF8F4",
+  "lang": "ru",
+  "icons": [
+    {
+      "src": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512'%3E%3Crect width='512' height='512' rx='112' fill='%23FAF8F4'/%3E%3Crect x='24' y='24' width='464' height='464' rx='92' fill='%23FFFFFF' stroke='%23B8860B' stroke-width='16'/%3E%3Cpath d='M136 352L256 128L376 352' fill='none' stroke='%230F766E' stroke-width='34' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cpath d='M182 276H330' fill='none' stroke='%23B8860B' stroke-width='30' stroke-linecap='round'/%3E%3Ccircle cx='256' cy='128' r='22' fill='%23B8860B'/%3E%3C/svg%3E",
+      "sizes": "192x192 512x512",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
