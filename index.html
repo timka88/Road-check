@@ -343,34 +343,54 @@
       gap: 14px;
     }
 
-    /* Motivational Quote Banner */
+    /* Motivational Quote Banner (Hardcore / Championship Style) */
     .quote-banner {
+      position: relative;
+      overflow: hidden;
+      background:
+        radial-gradient(320px 140px at 100% 0%, rgba(212, 175, 55, 0.16), transparent 65%),
+        linear-gradient(135deg, #0D0F10 0%, #15191B 60%, #111615 100%);
+      border: 1px solid rgba(212, 175, 55, 0.34);
+      border-left: 5px solid var(--gold-500);
+      border-radius: 14px;
+      padding: 18px 20px 17px;
+      margin-bottom: 16px;
+      box-shadow: 0 12px 28px rgba(13, 15, 16, 0.22);
+    }
+    .quote-top {
       display: flex;
       align-items: center;
       justify-content: space-between;
-      gap: 12px;
-      flex-wrap: wrap;
-      background: linear-gradient(135deg, #FFFFFF 0%, #FDF9EE 100%);
-      border: 1px solid var(--gold-border);
-      border-left: 4px solid var(--gold-600);
-      border-radius: var(--r-md);
-      padding: 12px 16px;
-      margin-bottom: 14px;
-      box-shadow: var(--shadow-xs);
+      gap: 10px;
+      margin-bottom: 8px;
+    }
+    .quote-kicker {
+      font-size: 11px;
+      font-weight: 800;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: #E8C55A;
+    }
+    .quote-author {
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: rgba(255, 255, 255, 0.48);
+      white-space: nowrap;
     }
     .quote-text {
       margin: 0;
-      font-size: 14.5px;
-      font-weight: 700;
-      color: var(--emerald-950);
-      letter-spacing: -0.01em;
+      font-size: 24px;
+      font-weight: 900;
+      line-height: 1.15;
+      letter-spacing: -0.025em;
+      text-transform: uppercase;
+      color: #FFFFFF;
     }
-    .quote-author {
-      font-size: 12px;
-      font-weight: 600;
-      color: var(--gold-700);
-      white-space: nowrap;
-      opacity: 0.92;
+    .quote-text .q-accent {
+      color: #F2CE63;
+      display: inline-block;
     }
 
     /* Priority Focus Cards */
@@ -886,8 +906,10 @@
       .hero-metrics .hero-stat:first-child { grid-column: 1 / -1; }
       .desktop-tabs { display: none; }
       .card { padding: 15px; border-radius: 16px; }
-      .quote-banner { padding: 11px 13px; gap: 4px 10px; margin-bottom: 12px; }
-      .quote-text { font-size: 13.5px; }
+      .quote-banner { padding: 15px 15px 14px; margin-bottom: 13px; border-left-width: 4px; }
+      .quote-kicker { font-size: 10px; letter-spacing: 0.13em; }
+      .quote-author { font-size: 10px; }
+      .quote-text { font-size: 19px; line-height: 1.18; }
       .grid-4 { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
       .focus-card { padding: 12px; border-radius: 15px; gap: 6px; }
       .focus-title { font-size: 14px; }
@@ -1539,8 +1561,11 @@
 
       return `
         <section class="quote-banner" aria-label="Цитата">
-          <p class="quote-text">«Чему радоваться? Работа не сделана.»</p>
-          <span class="quote-author">Job’s not finished · Кобе Брайант</span>
+          <div class="quote-top">
+            <span class="quote-kicker">JOB’S NOT FINISHED</span>
+            <span class="quote-author">КОБЕ БРАЙАНТ</span>
+          </div>
+          <p class="quote-text">ЧЕМУ РАДОВАТЬСЯ? <span class="q-accent">РАБОТА НЕ СДЕЛАНА.</span></p>
         </section>
 
         <section class="grid-4">
