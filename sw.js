@@ -1,4 +1,4 @@
-const CACHE_NAME = 'uae-roadmap-pwa-v1';
+const CACHE_NAME = 'uae-roadmap-pwa-v2';
 const ASSETS = [
   './',
   './index.html',
@@ -27,7 +27,7 @@ self.addEventListener('fetch', (event) => {
 
   const url = new URL(req.url);
   // Никогда не кэшируем запросы к GitHub API (синхронизация Gist)
-  if (url.hostname === 'api.github.com') return;
+  if (url.hostname === 'api.github.com' || url.hostname.endsWith('google.com') || url.hostname.endsWith('googleusercontent.com')) return;
 
   // Network-first для HTML, чтобы обновления подтягивались сразу
   if (req.mode === 'navigate' || url.pathname.endsWith('.html')) {

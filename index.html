@@ -894,6 +894,154 @@
       color: var(--text-soft);
     }
 
+    /* Calendar / Today Tab */
+    .cal-hero-card {
+      background: linear-gradient(135deg, #0D3F39 0%, #11574E 100%);
+      color: #FFFFFF;
+      border: 1px solid rgba(212, 175, 55, 0.35);
+      border-radius: var(--r-lg);
+      padding: 16px 18px;
+      margin-bottom: 14px;
+      box-shadow: 0 10px 24px rgba(7, 42, 38, 0.16);
+    }
+    .cal-hero-top {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+    .cal-hero-kicker {
+      font-size: 11px;
+      font-weight: 800;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: #F6DC84;
+    }
+    .cal-hero-title {
+      margin: 4px 0 0;
+      font-size: 19px;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+    }
+    .cal-selfstudy-box {
+      margin-top: 12px;
+      padding: 12px 14px;
+      border-radius: 12px;
+      background: rgba(255, 255, 255, 0.09);
+      border: 1px solid rgba(246, 220, 132, 0.32);
+    }
+    .cal-selfstudy-label {
+      font-size: 11px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: #F6DC84;
+      margin-bottom: 4px;
+    }
+    .cal-selfstudy-main {
+      font-size: 15px;
+      font-weight: 700;
+      color: #FFFFFF;
+      margin: 0;
+    }
+    .cal-selfstudy-sub {
+      font-size: 12.5px;
+      color: rgba(255, 255, 255, 0.78);
+      margin-top: 4px;
+    }
+    .timeline {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      margin-top: 12px;
+    }
+    .tl-item {
+      display: flex;
+      gap: 12px;
+      align-items: flex-start;
+      padding: 12px 14px;
+      border-radius: var(--r-md);
+      border: 1px solid var(--border);
+      background: #FFFFFF;
+      position: relative;
+    }
+    .tl-item.past {
+      opacity: 0.62;
+      background: var(--bg-subtle);
+    }
+    .tl-item.now {
+      border-color: var(--emerald-700);
+      background: linear-gradient(135deg, #FFFFFF 0%, #EAF7F4 100%);
+      box-shadow: 0 4px 14px rgba(15, 118, 110, 0.12);
+    }
+    .tl-item.selfstudy {
+      border-color: var(--gold-500);
+      border-left: 4px solid var(--gold-600);
+      background: linear-gradient(135deg, #FFFFFF 0%, #FDF9EE 100%);
+    }
+    .tl-time {
+      min-width: 86px;
+      flex-shrink: 0;
+      font-size: 12.5px;
+      font-weight: 700;
+      color: var(--emerald-900);
+      padding-top: 2px;
+    }
+    .tl-time small {
+      display: block;
+      font-weight: 500;
+      color: var(--text-soft);
+      font-size: 11.5px;
+    }
+    .tl-content { flex: 1; min-width: 0; }
+    .tl-title {
+      margin: 0;
+      font-size: 14.5px;
+      font-weight: 700;
+      color: var(--text);
+    }
+    .tl-meta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      align-items: center;
+      margin-top: 4px;
+      font-size: 12px;
+      color: var(--text-muted);
+    }
+    .free-windows {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 10px;
+    }
+    .free-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 6px 11px;
+      border-radius: 10px;
+      background: var(--emerald-bg);
+      border: 1px solid var(--emerald-border);
+      color: var(--emerald-900);
+      font-size: 12.5px;
+      font-weight: 600;
+    }
+    .code-box {
+      background: #111615;
+      color: #E5E7EB;
+      border-radius: 11px;
+      padding: 12px;
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 11.5px;
+      line-height: 1.45;
+      overflow-x: auto;
+      white-space: pre;
+      margin: 8px 0;
+      border: 1px solid rgba(212, 175, 55, 0.25);
+    }
+
     /* Mobile Optimization */
     @media (max-width: 768px) {
       body { padding-bottom: calc(88px + var(--safe-bottom)); }
@@ -1002,6 +1150,10 @@
         <svg class="ico" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76"/></svg>
         Матрица треков
       </button>
+      <button class="tab-btn" data-tab="today" type="button">
+        <svg class="ico" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+        Календарь дня
+      </button>
       <button class="tab-btn" data-tab="ambitions" type="button">
         <svg class="ico" viewBox="0 0 24 24"><path d="M3 21h18"/><path d="M5 21V7l7-4 7 4v14"/><path d="M9 21v-6h6v6"/></svg>
         Амбиции: 11 вузов и карта
@@ -1024,6 +1176,10 @@
     <button data-tab="tracks" type="button">
       <svg class="ico" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76"/></svg>
       <span>Треки</span>
+    </button>
+    <button data-tab="today" type="button">
+      <svg class="ico" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+      <span>Календарь</span>
     </button>
     <button data-tab="ambitions" type="button">
       <svg class="ico" viewBox="0 0 24 24"><path d="M3 21h18"/><path d="M5 21V7l7-4 7 4v14"/><path d="M9 21v-6h6v6"/></svg>
@@ -1068,12 +1224,86 @@
     </div>
   </div>
 
+  <!-- Google Calendar Modal -->
+  <div id="gcalModal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="gcalModalTitle">
+    <div class="modal">
+      <div class="card-header" style="margin-bottom:10px;">
+        <h2 id="gcalModalTitle">
+          <svg class="ico" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+          Google Календарь
+        </h2>
+        <button id="closeGcalModal" class="icon-btn neutral" type="button" aria-label="Закрыть">
+          <svg class="ico" viewBox="0 0 24 24"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>
+        </button>
+      </div>
+      <p class="muted" style="margin-top:0;">
+        Подключи свой Google Календарь через личный Google Apps Script — это бесплатно, работает без CORS и без истекающих токенов. При наличии сети трекер сам подгрузит события на неделю и сохранит их в кэш для офлайна.
+      </p>
+      <div class="field">
+        <label for="gcalUrlInput">URL веб-приложения Apps Script (заканчивается на /exec)</label>
+        <input id="gcalUrlInput" type="text" placeholder="https://script.google.com/macros/s/.../exec" autocomplete="off" />
+      </div>
+      <div class="field">
+        <label for="gcalKeyInput">Секретный ключ (тот же, что в скрипте)</label>
+        <input id="gcalKeyInput" type="password" placeholder="например, uae2027" autocomplete="off" />
+      </div>
+      <details style="margin-bottom:12px;">
+        <summary style="cursor:pointer;font-size:13px;font-weight:700;color:var(--emerald-800);">
+          Показать код для script.google.com (1 раз настроить за 2 мин)
+        </summary>
+        <div class="code-box" id="appsScriptCode">const SECRET = 'uae2027';
+
+function doGet(e) {
+  if (SECRET && (!e || !e.parameter || e.parameter.key !== SECRET)) {
+    return ContentService.createTextOutput(JSON.stringify({ error: 'Forbidden' }))
+      .setMimeType(ContentService.MimeType.JSON);
+  }
+  const now = new Date();
+  const start = new Date(now.getFullYear(), now.getMonth(), now.getDate() - 1, 0, 0, 0);
+  const end = new Date(now.getFullYear(), now.getMonth(), now.getDate() + 8, 23, 59, 59);
+  const events = CalendarApp.getDefaultCalendar().getEvents(start, end).map(ev => ({
+    id: ev.getId(),
+    title: ev.getTitle(),
+    start: ev.getStartTime().toISOString(),
+    end: ev.getEndTime().toISOString(),
+    allDay: ev.isAllDayEvent(),
+    location: ev.getLocation() || '',
+    description: ev.getDescription() || ''
+  }));
+  return ContentService.createTextOutput(JSON.stringify({
+    updatedAt: Date.now(),
+    events: events
+  })).setMimeType(ContentService.MimeType.JSON);
+}</div>
+        <button id="copyScriptBtn" class="btn btn-gold btn-sm" type="button">Скопировать код скрипта</button>
+      </details>
+      <div class="modal-actions">
+        <button id="saveGcalBtn" class="btn btn-primary" type="button">Сохранить и загрузить</button>
+        <button id="disconnectGcalBtn" class="btn btn-danger" type="button">Отключить</button>
+      </div>
+    </div>
+  </div>
+
   <div id="toast" class="toast" role="status" aria-live="polite"></div>
 
   <script>
   (() => {
     const STORAGE_KEY = 'uae_roadmap_emirates_v2';
     const GIST_CONFIG_KEY = 'uae_roadmap_gist_config_v1';
+    const GCAL_CONFIG_KEY = 'uae_roadmap_gcal_config_v1';
+    const GCAL_CACHE_KEY = 'uae_roadmap_gcal_cache_v1';
+
+    const DAILY_STUDY_TEMPLATE = {
+      1: { time: '17:00–18:00', startMin: 1020, endMin: 1080, track: 'acad', title: 'ОГЭ: точечная отработка слабых номеров (1 ч)', note: 'До тренировки по тхэквондо, с буфером на школьное ДЗ.' },
+      2: { time: '18:00–19:30', startMin: 1080, endMin: 1170, track: 'port', title: 'Портфолио peremena: задачи до MVP (1.5 ч)', note: 'До занятия с Антоном.' },
+      3: { time: '17:00–18:30', startMin: 1020, endMin: 1110, track: 'ai',   title: 'PyTorch и разбор тем Т-Банка (1.5 ч)', note: 'На свежую голову после школы.' },
+      4: { time: 'Свободный буфер', startMin: null, endMin: null, track: 'acad', title: 'Буферный день (контрольные / отдых)', note: 'Самостоятельная работа по желанию или восстановление.' },
+      5: { time: '17:15–18:15', startMin: 1035, endMin: 1095, track: 'lang', title: 'IELTS: Writing / Speaking (1 ч)', note: 'По свежим следам после репетитора.' },
+      6: { time: '11:00–13:00', startMin: 660,  endMin: 780,  track: 'lang', title: 'IELTS: пробник Listening + Reading (2 ч)', note: 'Строго по таймеру до обеда и выезда в ЦПМ.' },
+      0: { time: '18:00–19:00', startMin: 1080, endMin: 1140, track: 'ai',   title: 'Гибкий слот: PyTorch / ретроспектива недели (1 ч)', note: 'Можно пропустить, если устал после Т-Банка.' }
+    };
+
+    const SELF_STUDY_REGEX = /(pytorch|ielts|sat|огэ|peremena|портфолио|самостоятельн|спринт|дз|домашк|олимпиад|т-банк|цпм|прод|ml|код)/i;
 
     const ICONS = {
       check: '<svg class="ico ico-sm" viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg>',
@@ -1345,14 +1575,38 @@
       }
     }
 
+    function loadGcalConfig() {
+      try {
+        const raw = localStorage.getItem(GCAL_CONFIG_KEY);
+        return raw ? JSON.parse(raw) : { url: '', key: '' };
+      } catch { return { url: '', key: '' }; }
+    }
+    function loadGcalCache() {
+      try {
+        const raw = localStorage.getItem(GCAL_CACHE_KEY);
+        return raw ? JSON.parse(raw) : { updatedAt: 0, events: [] };
+      } catch { return { updatedAt: 0, events: [] }; }
+    }
+
+    function toDateKey(d) {
+      const y = d.getFullYear();
+      const m = String(d.getMonth() + 1).padStart(2, '0');
+      const day = String(d.getDate()).padStart(2, '0');
+      return `${y}-${m}-${day}`;
+    }
+
     let appData = loadLocalData();
     let gistConfig = loadGistConfig();
+    let gcalConfig = loadGcalConfig();
+    let gcalCache = loadGcalCache();
+    let gcalStatus = gcalConfig.url ? 'idle' : 'unconfigured'; // 'unconfigured' | 'loading' | 'ok' | 'offline' | 'error'
     let syncTimer = null;
     let lastSyncTime = '';
 
     const ui = {
       activeTab: 'sprints',
       activeWeekId: appData.weeks[1]?.id || appData.weeks[0]?.id || 'w1',
+      selectedDateKey: toDateKey(new Date()),
       regionFilter: 'all',
       grantFilter: 'all',
       uniView: 'cards',
@@ -1471,6 +1725,282 @@
         updateSyncPill('error', 'Ошибка Gist');
         if (!silent) showToast('Ошибка отправки: ' + err.message);
       }
+    }
+
+    async function fetchGoogleCalendar(silent = false) {
+      if (!gcalConfig.url) {
+        gcalStatus = 'unconfigured';
+        return;
+      }
+      if (!navigator.onLine) {
+        gcalStatus = 'offline';
+        if (ui.activeTab === 'today') render();
+        return;
+      }
+      gcalStatus = 'loading';
+      if (ui.activeTab === 'today') render();
+      try {
+        const sep = gcalConfig.url.includes('?') ? '&' : '?';
+        const fullUrl = gcalConfig.key
+          ? `${gcalConfig.url}${sep}key=${encodeURIComponent(gcalConfig.key)}`
+          : gcalConfig.url;
+        const res = await fetch(fullUrl, { cache: 'no-store' });
+        if (!res.ok) throw new Error(`HTTP ${res.status}`);
+        const data = await res.json();
+        if (data.error) throw new Error(data.error);
+        gcalCache = {
+          updatedAt: Date.now(),
+          events: Array.isArray(data.events) ? data.events : []
+        };
+        localStorage.setItem(GCAL_CACHE_KEY, JSON.stringify(gcalCache));
+        gcalStatus = 'ok';
+        if (ui.activeTab === 'today') render();
+        if (!silent) showToast(`Календарь обновлён (${gcalCache.events.length} соб.)`);
+      } catch (err) {
+        gcalStatus = navigator.onLine ? 'error' : 'offline';
+        if (ui.activeTab === 'today') render();
+        if (!silent) showToast('Ошибка календаря: ' + err.message);
+      }
+    }
+
+    function fmtTime(d) {
+      return d.toLocaleTimeString('ru-RU', { hour: '2-digit', minute: '2-digit' });
+    }
+
+    function fmtMins(m) {
+      const hh = String(Math.floor(m / 60)).padStart(2, '0');
+      const mm = String(m % 60).padStart(2, '0');
+      return `${hh}:${mm}`;
+    }
+
+    function computeFreeWindows(dayEvents) {
+      // Looking between 09:00 (540) and 22:00 (1320)
+      const busy = dayEvents
+        .filter(e => !e.allDay)
+        .map(e => {
+          const s = new Date(e.start);
+          const en = new Date(e.end);
+          return [s.getHours() * 60 + s.getMinutes(), en.getHours() * 60 + en.getMinutes()];
+        })
+        .filter(([a, b]) => b > 540 && a < 1320)
+        .map(([a, b]) => [Math.max(540, a), Math.min(1320, b)])
+        .sort((a, b) => a[0] - b[0]);
+
+      const merged = [];
+      for (const iv of busy) {
+        if (!merged.length || iv[0] > merged[merged.length - 1][1]) merged.push([...iv]);
+        else merged[merged.length - 1][1] = Math.max(merged[merged.length - 1][1], iv[1]);
+      }
+
+      const free = [];
+      let cursor = 540;
+      for (const [s, e] of merged) {
+        if (s - cursor >= 45) free.push({ start: cursor, end: s, mins: s - cursor });
+        cursor = Math.max(cursor, e);
+      }
+      if (1320 - cursor >= 45) free.push({ start: cursor, end: 1320, mins: 1320 - cursor });
+      return free;
+    }
+
+    function renderToday() {
+      const now = new Date();
+      const todayKey = toDateKey(now);
+      const [yy, mm, dd] = ui.selectedDateKey.split('-').map(Number);
+      const selDate = new Date(yy, mm - 1, dd);
+      const dow = selDate.getDay();
+      const tmpl = DAILY_STUDY_TEMPLATE[dow] || DAILY_STUDY_TEMPLATE[1];
+
+      // Build 7-day strip (from today -1 to today +5)
+      const dayChips = [];
+      const shortDays = ['Вс', 'Пн', 'Вт', 'Ср', 'Чт', 'Пт', 'Сб'];
+      for (let offset = -1; offset <= 5; offset++) {
+        const d = new Date(now.getFullYear(), now.getMonth(), now.getDate() + offset);
+        const key = toDateKey(d);
+        const lbl = offset === 0 ? 'Сегодня' : offset === 1 ? 'Завтра' : offset === -1 ? 'Вчера' : `${shortDays[d.getDay()]} ${d.getDate()}`;
+        dayChips.push({ key, lbl });
+      }
+
+      const dayEvents = (gcalCache.events || [])
+        .filter(ev => {
+          const st = new Date(ev.start);
+          return toDateKey(st) === ui.selectedDateKey;
+        })
+        .sort((a, b) => new Date(a.start) - new Date(b.start));
+
+      const selfStudyEvents = dayEvents.filter(ev => SELF_STUDY_REGEX.test(`${ev.title || ''} ${ev.description || ''}`));
+      const freeWindows = gcalConfig.url && dayEvents.length ? computeFreeWindows(dayEvents) : [];
+
+      // Check conflict between template slot and Google Calendar
+      let slotConflict = false;
+      if (tmpl.startMin !== null && dayEvents.length) {
+        slotConflict = dayEvents.some(ev => {
+          if (ev.allDay || SELF_STUDY_REGEX.test(ev.title || '')) return false;
+          const s = new Date(ev.start);
+          const e = new Date(ev.end);
+          const sM = s.getHours() * 60 + s.getMinutes();
+          const eM = e.getHours() * 60 + e.getMinutes();
+          return sM < tmpl.endMin && eM > tmpl.startMin;
+        });
+      }
+
+      const dateFormatted = selDate.toLocaleDateString('ru-RU', { weekday: 'long', day: 'numeric', month: 'long' });
+      const dateTitle = dateFormatted.charAt(0).toUpperCase() + dateFormatted.slice(1);
+
+      const statusText = !gcalConfig.url
+        ? 'Календарь не подключён · показана базовая сетка'
+        : gcalStatus === 'loading'
+          ? 'Проверяю Google Календарь...'
+          : gcalStatus === 'offline'
+            ? 'Офлайн · показан последний кэш'
+            : gcalStatus === 'error'
+              ? 'Ошибка загрузки · показан кэш'
+              : gcalCache.updatedAt
+                ? `Google Календарь · обновлено в ${fmtTime(new Date(gcalCache.updatedAt))}`
+                : 'Google Календарь подключён';
+
+      // Build self-study recommendation text
+      let selfStudyMain = `${tmpl.time} · ${tmpl.title}`;
+      let selfStudySub = tmpl.note;
+      if (selfStudyEvents.length) {
+        const firstSS = selfStudyEvents[0];
+        const st = new Date(firstSS.start);
+        const en = new Date(firstSS.end);
+        selfStudyMain = `${firstSS.allDay ? 'Весь день' : `${fmtTime(st)}–${fmtTime(en)}`} · ${firstSS.title}`;
+        selfStudySub = selfStudyEvents.length > 1
+          ? `Найдено в Google Календаре (${selfStudyEvents.length} слота самостоятельной работы на этот день).`
+          : 'Найдено прямо в твоём Google Календаре.';
+      } else if (slotConflict && freeWindows.length) {
+        const best = freeWindows.find(w => w.start >= 960) || freeWindows[freeWindows.length - 1];
+        selfStudyMain = `Окно ${fmtMins(best.start)}–${fmtMins(best.end)} · ${tmpl.title}`;
+        selfStudySub = `Базовый слот (${tmpl.time}) занят в Google Календаре — подобрали ближайшее свободное окно (${Math.round(best.mins / 60 * 10) / 10} ч).`;
+      }
+
+      // Find sprint tasks matching this day number + month
+      const dayNum = selDate.getDate();
+      const monthShort = selDate.toLocaleDateString('ru-RU', { month: 'short' }).replace('.', '').slice(0, 3).toLowerCase();
+      const matchingSprintTasks = [];
+      appData.weeks.forEach(w => w.tasks.forEach(t => {
+        const dStr = (t.day || '').toLowerCase();
+        if (dStr.includes(`${dayNum} ${monthShort}`)) matchingSprintTasks.push({ ...t, weekId: w.id });
+      }));
+
+      return `
+        <section class="cal-hero-card">
+          <div class="cal-hero-top">
+            <div>
+              <div class="cal-hero-kicker">Распорядок и фокус дня</div>
+              <h2 class="cal-hero-title">${esc(dateTitle)}</h2>
+              <div style="font-size:12px;color:rgba(255,255,255,0.72);margin-top:3px;">${esc(statusText)}</div>
+            </div>
+            <div style="display:flex;gap:6px;flex-wrap:wrap;">
+              ${gcalConfig.url ? `<button id="refreshGcalBtn" class="sync-pill" type="button" style="min-height:34px;padding:0 11px;">Обновить</button>` : ''}
+              <button id="openGcalModalBtn" class="sync-pill" type="button" style="min-height:34px;padding:0 11px;">
+                ${gcalConfig.url ? 'Настройки' : 'Подключить Google'}
+              </button>
+            </div>
+          </div>
+
+          <div class="cal-selfstudy-box">
+            <div class="cal-selfstudy-label">Когда самостоятельная работа</div>
+            <p class="cal-selfstudy-main">${esc(selfStudyMain)}</p>
+            <div class="cal-selfstudy-sub">${esc(selfStudySub)}</div>
+          </div>
+        </section>
+
+        <section class="card">
+          <div class="chip-strip" style="margin-bottom:12px;">
+            ${dayChips.map(c => `
+              <button class="chip ${c.key === ui.selectedDateKey ? 'active' : ''}" data-cal-day="${c.key}" type="button">
+                ${esc(c.lbl)}
+              </button>
+            `).join('')}
+          </div>
+
+          <div class="card-header" style="margin-bottom:6px;">
+            <div>
+              <h3 class="card-title">События Google Календаря</h3>
+              <div class="muted">${gcalConfig.url ? `Найдено событий: ${dayEvents.length}` : 'Подключи Google Календарь, чтобы видеть лицей, дорогу, тхэквондо и репетиторов здесь.'}</div>
+            </div>
+          </div>
+
+          ${!gcalConfig.url ? `
+            <div style="padding:14px;border-radius:12px;background:var(--bg-subtle);border:1px dashed var(--border-strong);margin-top:8px;">
+              <p style="margin:0 0 10px;font-size:13.5px;color:var(--text-muted);">
+                Пока Google Календарь не подключён, трекер ориентируется на твою базовую учебную сетку (7–8 ч/нед). Подключение через Apps Script занимает 2 минуты и потом работает само при наличии сети.
+              </p>
+              <button id="setupGcalInlineBtn" class="btn btn-primary btn-sm" type="button">${ICONS.calendar} Подключить Google Календарь</button>
+            </div>
+          ` : dayEvents.length ? `
+            <div class="timeline">
+              ${dayEvents.map(ev => {
+                const st = new Date(ev.start);
+                const en = new Date(ev.end);
+                const isToday = ui.selectedDateKey === todayKey;
+                const isPast = isToday && !ev.allDay && en < now;
+                const isNow = isToday && !ev.allDay && st <= now && en >= now;
+                const isSS = SELF_STUDY_REGEX.test(`${ev.title || ''} ${ev.description || ''}`);
+                const cls = isNow ? 'now' : isSS ? 'selfstudy' : isPast ? 'past' : '';
+                return `
+                  <div class="tl-item ${cls}">
+                    <div class="tl-time">
+                      ${ev.allDay ? 'Весь день' : `${fmtTime(st)}<small>до ${fmtTime(en)}</small>`}
+                    </div>
+                    <div class="tl-content">
+                      <p class="tl-title">${esc(ev.title || 'Без названия')}</p>
+                      <div class="tl-meta">
+                        ${isNow ? '<span class="badge b-ai">Сейчас</span>' : ''}
+                        ${isSS ? '<span class="badge b-gold">Самостоятельная</span>' : ''}
+                        ${isPast ? '<span class="badge b-neutral">Прошло</span>' : ''}
+                        ${ev.location ? `<span>${esc(ev.location)}</span>` : ''}
+                      </div>
+                    </div>
+                  </div>
+                `;
+              }).join('')}
+            </div>
+          ` : `
+            <p class="muted" style="margin:10px 0 4px;">На этот день в Google Календаре событий нет — день полностью свободен под учёбу и отдых.</p>
+          `}
+
+          ${freeWindows.length ? `
+            <div style="margin-top:16px;padding-top:14px;border-top:1px solid var(--border);">
+              <div style="font-size:13px;font-weight:700;color:var(--text);">Свободные окна для самостоятельной работы (с 09:00 до 22:00)</div>
+              <div class="free-windows">
+                ${freeWindows.map(w => `
+                  <span class="free-pill">${ICONS.clock} ${fmtMins(w.start)}–${fmtMins(w.end)} (${Math.round(w.mins / 60 * 10) / 10} ч)</span>
+                `).join('')}
+              </div>
+            </div>
+          ` : ''}
+        </section>
+
+        ${matchingSprintTasks.length ? `
+          <section class="card">
+            <div class="card-header" style="margin-bottom:8px;">
+              <h3 class="card-title">Задачи спринта на этот день</h3>
+            </div>
+            <div class="task-list">
+              ${matchingSprintTasks.map(t => {
+                const tr = TRACKS[t.track] || TRACKS.ai;
+                return `
+                  <div class="task-item ${t.done ? 'done' : ''}">
+                    <button class="check-btn ${t.done ? 'checked' : ''}" data-toggle-cal-task="${t.weekId}:${t.id}" type="button" aria-label="Отметить задачу">
+                      ${t.done ? ICONS.check : ''}
+                    </button>
+                    <div class="task-body">
+                      <div class="task-meta">
+                        <span class="badge ${tr.badge}">${esc(tr.name)}</span>
+                        <span class="time-pill">${ICONS.clock} ${esc(t.time)}</span>
+                      </div>
+                      <p class="task-title">${esc(t.title)}</p>
+                    </div>
+                  </div>
+                `;
+              }).join('')}
+            </div>
+          </section>
+        ` : ''}
+      `;
     }
 
     function exportWeekICS(week) {
@@ -1938,6 +2468,7 @@
 
       if (ui.activeTab === 'sprints') $root.innerHTML = renderSprints();
       else if (ui.activeTab === 'tracks') $root.innerHTML = renderTracks();
+      else if (ui.activeTab === 'today') $root.innerHTML = renderToday();
       else $root.innerHTML = renderAmbitions();
 
       bindDynamicEvents();
@@ -2036,6 +2567,27 @@
           if (item) { item.done = !item.done; saveLocal(); render(); }
         });
       });
+
+      $root.querySelectorAll('[data-cal-day]').forEach(btn => {
+        btn.addEventListener('click', () => {
+          ui.selectedDateKey = btn.dataset.calDay;
+          render();
+        });
+      });
+      $root.querySelectorAll('[data-toggle-cal-task]').forEach(btn => {
+        btn.addEventListener('click', () => {
+          const [wid, tid] = btn.dataset.toggleCalTask.split(':');
+          const week = appData.weeks.find(w => w.id === wid);
+          const task = week?.tasks.find(t => t.id === tid);
+          if (task) { task.done = !task.done; saveLocal(); render(); }
+        });
+      });
+      const openGcalBtn = document.getElementById('openGcalModalBtn');
+      if (openGcalBtn) openGcalBtn.addEventListener('click', openGcalModal);
+      const inlineGcalBtn = document.getElementById('setupGcalInlineBtn');
+      if (inlineGcalBtn) inlineGcalBtn.addEventListener('click', openGcalModal);
+      const refreshGcalBtn = document.getElementById('refreshGcalBtn');
+      if (refreshGcalBtn) refreshGcalBtn.addEventListener('click', () => fetchGoogleCalendar(false));
     }
 
     document.querySelectorAll('[data-tab]').forEach(btn => {
@@ -2114,10 +2666,57 @@
       showToast('Синхронизация отключена');
     });
 
-    document.addEventListener('visibilitychange', () => {
-      if (document.visibilityState === 'visible' && gistConfig.gistId && gistConfig.token) {
-        pullFromGist(true);
+    const $gcalModal = document.getElementById('gcalModal');
+    function openGcalModal() {
+      document.getElementById('gcalUrlInput').value = gcalConfig.url || '';
+      document.getElementById('gcalKeyInput').value = gcalConfig.key || '';
+      $gcalModal.classList.add('open');
+    }
+    function closeGcalModal() { $gcalModal.classList.remove('open'); }
+
+    document.getElementById('closeGcalModal').addEventListener('click', closeGcalModal);
+    $gcalModal.addEventListener('click', (e) => { if (e.target === $gcalModal) closeGcalModal(); });
+
+    document.getElementById('copyScriptBtn').addEventListener('click', async () => {
+      const code = document.getElementById('appsScriptCode').textContent;
+      try {
+        await navigator.clipboard.writeText(code);
+        showToast('Код скопирован');
+      } catch {
+        showToast('Выдели и скопируй код вручную');
       }
+    });
+
+    document.getElementById('saveGcalBtn').addEventListener('click', async () => {
+      const url = document.getElementById('gcalUrlInput').value.trim();
+      const key = document.getElementById('gcalKeyInput').value.trim();
+      if (!url) { showToast('Вставь URL веб-приложения Apps Script'); return; }
+      gcalConfig = { url, key };
+      localStorage.setItem(GCAL_CONFIG_KEY, JSON.stringify(gcalConfig));
+      closeGcalModal();
+      await fetchGoogleCalendar(false);
+    });
+
+    document.getElementById('disconnectGcalBtn').addEventListener('click', () => {
+      gcalConfig = { url: '', key: '' };
+      gcalCache = { updatedAt: 0, events: [] };
+      gcalStatus = 'unconfigured';
+      localStorage.removeItem(GCAL_CONFIG_KEY);
+      localStorage.removeItem(GCAL_CACHE_KEY);
+      closeGcalModal();
+      render();
+      showToast('Google Календарь отключён');
+    });
+
+    document.addEventListener('visibilitychange', () => {
+      if (document.visibilityState === 'visible') {
+        if (gistConfig.gistId && gistConfig.token) pullFromGist(true);
+        if (gcalConfig.url) fetchGoogleCalendar(true);
+      }
+    });
+
+    window.addEventListener('online', () => {
+      if (gcalConfig.url) fetchGoogleCalendar(true);
     });
 
     if ('serviceWorker' in navigator) {
@@ -2131,6 +2730,9 @@
       pullFromGist(true);
     } else {
       updateSyncPill('local', 'Локально');
+    }
+    if (gcalConfig.url) {
+      fetchGoogleCalendar(true);
     }
   })();
   </script>
