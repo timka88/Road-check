@@ -1292,6 +1292,7 @@ function doGet(e) {
     const GIST_CONFIG_KEY = 'uae_roadmap_gist_config_v1';
     const GCAL_CONFIG_KEY = 'uae_roadmap_gcal_config_v1';
     const GCAL_CACHE_KEY = 'uae_roadmap_gcal_cache_v1';
+    const MARATHON_START_KEY = '2027-01-04';
 
     const DAILY_STUDY_TEMPLATE = {
       1: { time: '17:00–18:00', startMin: 1020, endMin: 1080, track: 'acad', title: 'ОГЭ: точечная отработка слабых номеров (1 ч)', note: 'До тренировки по тхэквондо, с буфером на школьное ДЗ.' },
@@ -1605,7 +1606,7 @@ function doGet(e) {
 
     const ui = {
       activeTab: 'sprints',
-      activeWeekId: appData.weeks[1]?.id || appData.weeks[0]?.id || 'w1',
+      activeWeekId: appData.weeks[0]?.id || 'w1',
       selectedDateKey: toDateKey(new Date()),
       regionFilter: 'all',
       grantFilter: 'all',
@@ -1809,11 +1810,13 @@ function doGet(e) {
       const selDate = new Date(yy, mm - 1, dd);
       const dow = selDate.getDay();
       const tmpl = DAILY_STUDY_TEMPLATE[dow] || DAILY_STUDY_TEMPLATE[1];
+      const isBeforeStart = ui.selectedDateKey < MARATHON_START_KEY;
+      const isHolidaySprint = ui.selectedDateKey >= '2027-01-04' && ui.selectedDateKey <= '2027-01-10';
 
-      // Build 7-day strip (from today -1 to today +5)
+      // Build day strip (from today -1 to today +6 so Jan 4 is immediately visible)
       const dayChips = [];
       const shortDays = ['Вс', 'Пн', 'Вт', 'Ср', 'Чт', 'Пт', 'Сб'];
-      for (let offset = -1; offset <= 5; offset++) {
+      for (let offset = -1; offset <= 6; offset++) {
         const d = new Date(now.getFullYear(), now.getMonth(), now.getDate() + offset);
         const key = toDateKey(d);
         const lbl = offset === 0 ? 'Сегодня' : offset === 1 ? 'Завтра' : offset === -1 ? 'Вчера' : `${shortDays[d.getDay()]} ${d.getDate()}`;
@@ -1830,9 +1833,20 @@ function doGet(e) {
       const selfStudyEvents = dayEvents.filter(ev => SELF_STUDY_REGEX.test(`${ev.title || ''} ${ev.description || ''}`));
       const freeWindows = gcalConfig.url && dayEvents.length ? computeFreeWindows(dayEvents) : [];
 
+      // Find sprint tasks matching this day number + month
+      const dayNum = selDate.getDate();
+      const monthShort = selDate.toLocaleDateString('ru-RU', { month: 'short' }).replace('.', '').slice(0, 3).toLowerCase();
+      const matchingSprintTasks = [];
+      if (!isBeforeStart) {
+        appData.weeks.forEach(w => w.tasks.forEach(t => {
+          const dStr = (t.day || '').toLowerCase();
+          if (dStr.includes(`${dayNum} ${monthShort}`)) matchingSprintTasks.push({ ...t, weekId: w.id });
+        }));
+      }
+
       // Check conflict between template slot and Google Calendar
       let slotConflict = false;
-      if (tmpl.startMin !== null && dayEvents.length) {
+      if (!isBeforeStart && tmpl.startMin !== null && dayEvents.length) {
         slotConflict = dayEvents.some(ev => {
           if (ev.allDay || SELF_STUDY_REGEX.test(ev.title || '')) return false;
           const s = new Date(ev.start);
@@ -1859,9 +1873,17 @@ function doGet(e) {
                 : 'Google Календарь подключён';
 
       // Build self-study recommendation text
+      let selfStudyLabel = 'Когда самостоятельная работа';
       let selfStudyMain = `${tmpl.time} · ${tmpl.title}`;
       let selfStudySub = tmpl.note;
-      if (selfStudyEvents.length) {
+
+      if (isBeforeStart) {
+        const startD = new Date(2027, 0, 4);
+        const daysToStart = Math.max(1, Math.round((startD - selDate) / 86400000));
+        selfStudyLabel = 'До старта марафона (4 января)';
+        selfStudyMain = 'Отдых и каникулы — самостоятельной работы нет';
+        selfStudySub = `Марафон стартует в понедельник, 4 января (осталось ${daysToStart} дн.). Набирайся сил перед запуском.`;
+      } else if (selfStudyEvents.length) {
         const firstSS = selfStudyEvents[0];
         const st = new Date(firstSS.start);
         const en = new Date(firstSS.end);
@@ -1869,20 +1891,18 @@ function doGet(e) {
         selfStudySub = selfStudyEvents.length > 1
           ? `Найдено в Google Календаре (${selfStudyEvents.length} слота самостоятельной работы на этот день).`
           : 'Найдено прямо в твоём Google Календаре.';
+      } else if (matchingSprintTasks.length) {
+        const t = matchingSprintTasks[0];
+        selfStudyMain = `${t.time} · ${t.title}`;
+        selfStudySub = t.note || 'Запланировано в текущем спринте.';
+      } else if (isHolidaySprint) {
+        selfStudyMain = 'Свободный день каникул';
+        selfStudySub = 'По плану первой недели (4–10 янв) на этот день спринт-задач нет — можно отдыхать или закрыть хвосты по желанию.';
       } else if (slotConflict && freeWindows.length) {
         const best = freeWindows.find(w => w.start >= 960) || freeWindows[freeWindows.length - 1];
         selfStudyMain = `Окно ${fmtMins(best.start)}–${fmtMins(best.end)} · ${tmpl.title}`;
         selfStudySub = `Базовый слот (${tmpl.time}) занят в Google Календаре — подобрали ближайшее свободное окно (${Math.round(best.mins / 60 * 10) / 10} ч).`;
       }
-
-      // Find sprint tasks matching this day number + month
-      const dayNum = selDate.getDate();
-      const monthShort = selDate.toLocaleDateString('ru-RU', { month: 'short' }).replace('.', '').slice(0, 3).toLowerCase();
-      const matchingSprintTasks = [];
-      appData.weeks.forEach(w => w.tasks.forEach(t => {
-        const dStr = (t.day || '').toLowerCase();
-        if (dStr.includes(`${dayNum} ${monthShort}`)) matchingSprintTasks.push({ ...t, weekId: w.id });
-      }));
 
       return `
         <section class="cal-hero-card">
@@ -1901,7 +1921,7 @@ function doGet(e) {
           </div>
 
           <div class="cal-selfstudy-box">
-            <div class="cal-selfstudy-label">Когда самостоятельная работа</div>
+            <div class="cal-selfstudy-label">${esc(selfStudyLabel)}</div>
             <p class="cal-selfstudy-main">${esc(selfStudyMain)}</p>
             <div class="cal-selfstudy-sub">${esc(selfStudySub)}</div>
           </div>
@@ -1938,7 +1958,7 @@ function doGet(e) {
                 const isToday = ui.selectedDateKey === todayKey;
                 const isPast = isToday && !ev.allDay && en < now;
                 const isNow = isToday && !ev.allDay && st <= now && en >= now;
-                const isSS = SELF_STUDY_REGEX.test(`${ev.title || ''} ${ev.description || ''}`);
+                const isSS = !isBeforeStart && SELF_STUDY_REGEX.test(`${ev.title || ''} ${ev.description || ''}`);
                 const cls = isNow ? 'now' : isSS ? 'selfstudy' : isPast ? 'past' : '';
                 return `
                   <div class="tl-item ${cls}">
@@ -1959,10 +1979,10 @@ function doGet(e) {
               }).join('')}
             </div>
           ` : `
-            <p class="muted" style="margin:10px 0 4px;">На этот день в Google Календаре событий нет — день полностью свободен под учёбу и отдых.</p>
+            <p class="muted" style="margin:10px 0 4px;">На этот день в Google Календаре событий нет — день полностью свободен.</p>
           `}
 
-          ${freeWindows.length ? `
+          ${!isBeforeStart && freeWindows.length ? `
             <div style="margin-top:16px;padding-top:14px;border-top:1px solid var(--border);">
               <div style="font-size:13px;font-weight:700;color:var(--text);">Свободные окна для самостоятельной работы (с 09:00 до 22:00)</div>
               <div class="free-windows">
